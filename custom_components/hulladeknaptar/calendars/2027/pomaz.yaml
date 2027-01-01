@@ -1,0 +1,818 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2013_Pom%C3%A1z_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# Kézzel javítva: a két beosztásban eltérően írt utcanevek és a nyilvánvaló elírások. Ahol az utca nincs mindkét
+# listában, vagy több körzetben is szerepel, a beállítás rákérdez.
+town: Pomáz
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+out_by: "4:00"
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Hétfő
+        collections:
+          vegyes:
+            weekly: hétfő
+        streets:
+          - Ady Endre köz
+          - Bodnár utca
+          - Borostyán utca
+          - Cibere utca
+          - Csiperke utca
+          - Dézsa utca
+          - Donga utca
+          - Folyondár utca
+          - Gyömbér utca
+          - Hargita utca
+          - Hecsedli utca
+          - Íjász utca
+          - Kakukkfű utca
+          - Kankalin utca
+          - Kavics köz
+          - Kőhegy utca
+          - Majoránna utca
+          - Mélyút utca
+          - Menyét utca
+          - Napfény utca
+          - Őzláb utca
+          - Pankos út
+          - Róka utca
+          - Rozmaring utca
+          - Susnyár dűlő
+          - Susnyár-patak utca
+          - Szarvas utca
+          - Szüret utca
+          - Tűztövis utca
+          - Uglarovica dűlő
+          - Vackor utca
+      - name: Szerda
+        collections:
+          vegyes:
+            weekly: szerda
+        streets:
+          - Álmos utca
+          - Árvácska utca
+          - Árvalányhaj utca
+          - Bacsó Béla utca
+          - Bartók Béla utca
+          - Beethoven utca
+          - Béke utca
+          - Bihari János utca
+          - Bodza utca
+          - Boglárka köz
+          - Boglárka utca
+          - Borbolya köz
+          - Borbolya utca
+          - Búzavirág utca
+          - Dera utca
+          - Diófa utca
+          - Dolinai út
+          - Dózsa György utca
+          - Előd utca
+          - Erkel Ferenc utca
+          - Füleki utca
+          - Fűzfa utca
+          - Gábor Áron köz
+          - Gábor Áron utca
+          - Goethe köz
+          - Goethe utca
+          - Gyöngyvirág utca
+          - Hajnal utca
+          - Huba utca
+          - Huszár utca
+          - Ibolya utca
+          - Jankovich Gyula utca
+          - József Attila utca
+          - Kálmán Imre utca
+          - Kamilla út
+          - Kartal utca
+          - Katona Sándor utca
+          - Kodály Zoltán utca
+          - Kond utca
+          - Koppány utca
+          - Kubinyi Kálmán utca
+          - Kurucz utca
+          - Levendula utca
+          - Liliom köz
+          - Liliom utca
+          - Liszt Ferenc utca
+          - Lóczy Lajos utca
+          - Magyar köz
+          - Magyar utca
+          - Majdán utca
+          - Margaréta köz
+          - Margaréta utca
+          - Mártírok útja
+          - Nárcisz utca
+          - Nyár utca
+          - Ond utca
+          - Orgona utca
+          - Ősz utca
+          - Panoráma köz
+          - Panoráma út
+          - Pápay László utca
+          - Pataksor utca
+          - Pipacs utca
+          - Rákóczi Ferenc utca
+          - Rezeda utca
+          - Rózsa köz
+          - Rózsa utca
+          - Somogyi-Bacsó utca
+          - Szamóca utca
+          - Szarkaláb utca
+          - Százszorszép utca
+          - Szegfű utca
+          - Szentendrei út
+          - Szőlőtelep utca
+          - Táncsics Mihály utca
+          - Tas utca
+          - Tátika utca
+          - Tavasz utca
+          - Tél utca
+          - Télfy köz
+          - Töhötöm utca
+          - Tompa Mihály utca
+          - Tövis köz
+          - Tulipán utca
+          - Vár utca
+          - Verdi utca
+          - Viola utca
+          - Víztorony köz
+          - Víztorony utca
+          - Zsálya utca
+      - name: Csütörtök
+        collections:
+          vegyes:
+            weekly: csütörtök
+        streets:
+          - Alsóvár utca
+          - Arany János utca
+          - Árpád fejedelem útja
+          - Attila utca
+          - Babits Mihály utca
+          - Bajcsy-Zsilinszky Endre utca
+          - Balassi Bálint utca
+          - Barát-patak utca
+          - Báthori utca
+          - Bethlen Gábor utca
+          - Bibó István utca
+          - Bocskai István utca
+          - Bolyai J. utca
+          - Budakalászi út
+          - Csarnok utca
+          - Csokonai Mihály utca
+          - Deák Ferenc utca
+          - Dera utca
+          - Dobó István utca
+          - Eötvös Lóránd utca
+          - Felsővár utca
+          - Gárdonyi Géza utca
+          - Határ köz
+          - Határ út
+          - Illyés Gyula utca
+          - Iparos utca
+          - IV. Béla utca
+          - Jókai Mór utca
+          - Kandó Kálmán utca
+          - Katona József utca
+          - Klisovác dűlő
+          - Klisovác utca
+          - Kölcsey Ferenc utca
+          - Községháza utca
+          - Madách Imre utca
+          - Madách köz
+          - Május 1. utca
+          - Mátyás király utca
+          - Mikszáth Kálmán utca
+          - Móra Ferenc utca
+          - Móricz Zsigmond utca
+          - Nagy László utca
+          - Németh László utca
+          - Petőfi Sándor utca
+          - Széchenyi István utca
+          - Szilágyi Erzsébet utca
+          - Teleki József utca
+          - Toldi Miklós utca
+          - Váci Mihály utca
+          - Vörösmarty Mihály utca
+          - Ybl Miklós utca
+          - Zrínyi Miklós utca
+      - name: Péntek
+        collections:
+          vegyes:
+            weekly: péntek
+        streets:
+          - Ady Endre utca
+          - Áfonya utca
+          - Akácfa utca
+          - Alma utca
+          - Almasor utca
+          - Aradi utca
+          - Árok utca
+          - Aulich Lajos utca
+          - Balogh Ádám utca
+          - Barackos köz
+          - Barackos utca
+          - Bem József utca
+          - Beniczky köz
+          - Beniczky utca
+          - Berkenye utca
+          - Birs utca
+          - Boróka köz
+          - Cseresznyés utca
+          - Csermely utca
+          - Csipkebokor utca
+          - Csobogó utca
+          - Czikó János utca
+          - Dallam köz
+          - Damjanich utca
+          - Dankó Pista utca
+          - Dobogókői út
+          - Egres utca
+          - Eper köz
+          - Eper utca
+          - Erdő utca
+          - Fáy András köz
+          - Fáy András utca
+          - Felső Málna utca
+          - Felsőhegy utca
+          - Forrás köz
+          - Forrás út
+          - Füge utca
+          - Galagonya köz
+          - Galagonya utca
+          - Galamb utca
+          - Garat utca
+          - Gesztenyés köz
+          - Gesztenyés utca
+          - Gólya utca
+          - Guriga utca
+          - Hársfa utca
+          - Hegyalja lejtő
+          - Hegyalja utca
+          - Holló köz
+          - Honfoglalás útja
+          - Horváth utca
+          - Hunyadi János utca
+          - Iskola utca
+          - Jóbarátok útja
+          - Jóska utca
+          - Juharfa köz
+          - Kadarka utca
+          - Kápolna utca
+          - Kisrét utca
+          - Klapka György utca
+          - Knézits Károly utca
+          - Kökény utca
+          - Körte utca
+          - Kós Károly utca
+          - Kossuth Lajos utca
+          - Kosztolányi Dezső utca
+          - Kovács utca
+          - Középhegy utca
+          - Lámpa utca
+          - Lázár Vilmos utca
+          - Lejtő utca
+          - Luppa Vidor utca
+          - Magas út
+          - Málna utca
+          - Mandics utca
+          - Mandula utca
+          - Margitligeti út
+          - Meggyfa utca
+          - Meselia utca
+          - Mogyoró utca
+          - Molnár utca
+          - Nagyrét utca
+          - Naspolya utca
+          - Nikola Tesla utca
+          - Nyárfás köz
+          - Orlovácz utca
+          - Otelló köz
+          - Otelló utca
+          - Papmalom utca
+          - Peklár utca
+          - Plébánia utca
+          - Radnóti Miklós utca
+          - Ravatalozó utca
+          - Reményik Sándor utca
+          - Ribizli utca
+          - Ringló utca
+          - Sashegyi Sándor utca
+          - Seregély utca
+          - Sicambria utca
+          - Sólyom utca
+          - Sport utca
+          - Susnyár út
+          - Szedres utca
+          - Szerb utca
+          - Szilva utca
+          - Sztojity Szteván utca
+          - Tamási Áron köz
+          - Tamási Áron utca
+          - Templom tér
+          - Tölgyes Kálmán utca
+          - Tölgyfa utca
+          - Török Ignác utca
+          - Tóth Árpád utca
+          - Vadrózsa utca
+          - Vadvirág utca
+          - Varázshegy utca
+          - Vasvári Pál utca
+          - Vécsey Károly utca
+          - Verebes utca
+          - Vincellér utca
+          - Vízesés utca
+          - Víztároló utca
+          - Vróci út
+          - Vujcsics tér
+          - Wagner utca
+          - Wass Albert utca
+          - Watthay utca
+          - Wrabel Sándor utca
+  - name: Szelektív és zöldhulladék
+    districts:
+      - name: Csütörtök, CS1 és CS3
+        collections:
+          szelektiv:
+            dates:
+              1: [7, 21]
+              2: [4, 18]
+              3: [4, 18]
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+              12: [9, 23]
+          zold:
+            dates:
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+              12: [2]
+          fenyo:
+            dates:
+              1: [14]
+              2: [11]
+        streets:
+          - Alsóvár utca
+          - Árvácska köz
+          - Árvácska utca
+          - Árvalányhaj utca
+          - Bacsó Béla utca
+          - Balassi Bálint utca
+          - Barát-patak utca
+          - Bartók Béla utca
+          - Báthori utca
+          - Beethoven utca
+          - Béke utca
+          - Benczúr Gyula utca
+          - Bibó István utca
+          - Bihari János utca
+          - Bolyai J. utca
+          - Borbolya köz
+          - Borbolya utca
+          - Búzavirág utca
+          - Deák Ferenc utca
+          - Dobó István utca
+          - Dolina lejtő
+          - Eötvös Lóránd utca
+          - Erkel Ferenc utca
+          - Felsővár utca
+          - Fényes Adolf utca
+          - Gyöngyvirág utca
+          - Hajnal utca
+          - Ibolya utca
+          - Illyés Gyula utca
+          - Kálmán Imre utca
+          - Kamilla út
+          - Kandó Kálmán utca
+          - Katona József utca
+          - Katona Sándor utca
+          - Klisovác dűlő
+          - Klisovác utca
+          - Kőbánya utca
+          - Kodály Zoltán utca
+          - Kubinyi Kálmán utca
+          - Levendula utca
+          - Liliom köz
+          - Liliom utca
+          - Liszt Ferenc utca
+          - Lóczy Lajos utca
+          - Madách Imre utca
+          - Madách köz
+          - Majdán utca
+          - Margaréta köz
+          - Margaréta utca
+          - Mártírok útja
+          - Mikszáth Kálmán utca
+          - Móra Ferenc utca
+          - Móricz Zsigmond utca
+          - Munkácsy Mihály utca
+          - Nagy László utca
+          - Nárcisz utca
+          - Németh László utca
+          - Nyár utca
+          - Orgona utca
+          - Ősz utca
+          - Panoráma köz
+          - Panoráma út
+          - Pápay László utca
+          - Pipacs utca
+          - Rezeda utca
+          - Somogyi-Bacsó utca
+          - Szarkaláb utca
+          - Százszorszép utca
+          - Széchenyi István utca
+          - Szegfű utca
+          - Székely Bertalan utca
+          - Szelistye sétány
+          - Szentendrei út
+          - Táncsics Mihály utca
+          - Tátika utca
+          - Tavasz utca
+          - Tél utca
+          - Télfy köz
+          - Tulipán utca
+          - Váci Mihály utca
+          - Vár köz
+          - Verdi utca
+          - Viola utca
+          - Víztorony köz
+          - Víztorony utca
+          - Vörösmarty Mihály utca
+          - Ybl Miklós utca
+          - Zsálya utca
+      - name: Péntek, P1 és P3
+        collections:
+          szelektiv:
+            dates:
+              1: [8, 22]
+              2: [5, 19]
+              3: [5, 19]
+              4: [2, 16, 30]
+              5: [14, 28]
+              6: [11, 25]
+              7: [9, 23]
+              8: [6, 20]
+              9: [3, 17]
+              10: [1, 15, 29]
+              11: [12, 26]
+              12: [10, 24]
+          zold:
+            dates:
+              4: [9, 23]
+              5: [7, 21]
+              6: [4, 18]
+              7: [2, 16, 30]
+              8: [13, 27]
+              9: [10, 24]
+              10: [8, 22]
+              11: [5, 19]
+              12: [3]
+          fenyo:
+            dates:
+              1: [15]
+              2: [12]
+        streets:
+          - Ady Endre köz
+          - Ady Endre utca
+          - Akácfa utca
+          - Almasor utca
+          - Ánizs utca
+          - Aradi utca
+          - Árok utca
+          - Bagoly utca
+          - Bodnár utca
+          - Bojtorján utca
+          - Borostyán utca
+          - Borz utca
+          - Cibere utca
+          - Cickány utca
+          - Cinege utca
+          - Csermely utca
+          - Csiperke utca
+          - Csipkebokor utca
+          - Czikó János utca
+          - Damjanich utca
+          - Dézsa utca
+          - Donga utca
+          - Dúcz László út
+          - Erdő utca
+          - Folyondár utca
+          - Forrás köz
+          - Forrás út
+          - Galamb utca
+          - Guriga utca
+          - Gyömbér utca
+          - Hargita utca (eleje)
+          - Határi dűlő
+          - Hecsedli utca
+          - Holló köz
+          - Honfoglalás útja
+          - Hordó utca
+          - Horváth utca
+          - Hullám köz
+          - Íjász utca
+          - Jázmin utca
+          - Jeges Ernő utca
+          - Jóbarátok útja
+          - Jóska utca
+          - Juharfa köz
+          - Kadarka utca
+          - Kakukkfű utca
+          - Kankalin utca (eleje)
+          - Kápolna utca
+          - Kaptár utca
+          - Kartália dűlő
+          - Kavics köz
+          - Kiskovácsi
+          - Klapka György utca
+          - Kőhegy lejtő
+          - Kőhegy utca
+          - Kós Károly utca
+          - Kosztolányi Dezső utca
+          - Kráter utca
+          - Láva köz
+          - Lejtő utca
+          - Lugi dűlő
+          - Magas út
+          - Majoránna utca
+          - Mandics utca
+          - Meder köz
+          - Mélyút utca
+          - Menta utca
+          - Menyét utca
+          - Mókus utca
+          - Muflon utca
+          - Napfény utca
+          - Naspolya utca
+          - Nyárfás köz
+          - Nyíl utca
+          - Orlovácz utca
+          - Otelló köz
+          - Őzike utca
+          - Őzláb utca (Vrócitól lefelé)
+          - Pacsirta utca
+          - Pankos út
+          - Peklár utca
+          - Pirkadat utca
+          - Puttony utca
+          - Radnóti Miklós utca
+          - Reményik Sándor utca
+          - Róka utca
+          - Rozmaring utca
+          - Sas utca
+          - Sashegyi Sándor utca
+          - Seregély utca
+          - Sirály utca
+          - Sólyom utca
+          - Susnyár dűlő
+          - Susnyár út
+          - Susnyár-patak utca
+          - Szárazér utca
+          - Szarvas utca
+          - Szüret utca (alsó része)
+          - Szuszogó utca
+          - Tamási Áron köz
+          - Tamási Áron utca
+          - Tárkony utca
+          - Tölgyes Kálmán utca
+          - Tölgyfa utca
+          - Tóth Árpád utca
+          - Tűzhányó utca
+          - Tűztövis utca
+          - Uglarovica dűlő
+          - Vackor utca
+          - Vadrózsa utca
+          - Vadszőlő utca
+          - Vércse utca
+          - Vidra köz
+          - Vróci köz
+          - Vróci út (Őzláb utcától lefelé)
+          - Wagner utca
+          - Wass Albert utca
+          - Wrabel Sándor utca
+          - Zápor utca
+          - Zerge utca
+          - Zuhatag utca
+      - name: Csütörtök, CS2 és CS4
+        collections:
+          szelektiv:
+            dates:
+              1: [14, 28]
+              2: [11, 25]
+              3: [11, 25]
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+              12: [2, 16, 30]
+          zold:
+            dates:
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+          fenyo:
+            dates:
+              1: [21]
+              2: [4]
+        streets:
+          - Álmos utca
+          - Arany János utca
+          - Árpád fejedelem útja
+          - Attila utca
+          - Babits Mihály utca
+          - Bajcsy-Zsilinszky Endre utca
+          - Bethlen Gábor utca
+          - Bocskai István utca
+          - Boglárka köz
+          - Boglárka utca
+          - Budakalászi út
+          - Csarnok utca
+          - Csokonai Mihály utca
+          - Dolinai út (eleje)
+          - Dózsa György utca
+          - Előd utca
+          - Emese utca
+          - Füleki utca
+          - Gárdonyi Géza utca
+          - Határ köz
+          - Határ út
+          - Hősök tere
+          - Huba utca
+          - Huszár utca
+          - Iparos utca
+          - IV. Béla utca
+          - Jankovich Gyula utca
+          - Jókai Mór utca
+          - József Attila utca
+          - Kartal utca
+          - Kölcsey Ferenc utca
+          - Kond utca
+          - Koppány utca
+          - Magyar köz
+          - Magyar utca
+          - Május 1. utca
+          - Mátyás király utca
+          - Oberhausen tér
+          - Ond utca
+          - Petőfi Sándor utca
+          - Rákóczi Ferenc utca
+          - Rózsa köz
+          - Rózsa utca
+          - Szamóca utca
+          - Szent István tér
+          - Szent Miklós tér
+          - Szilágyi Erzsébet utca
+          - Szőlőtelep utca
+          - Tas utca
+          - Teleki József utca
+          - Töhötöm utca
+          - Toldi Miklós utca
+          - Tompa Mihály utca
+          - Tövis köz
+          - Vasút utca
+          - Zrínyi Miklós utca
+      - name: Péntek, P2 és P4
+        collections:
+          szelektiv:
+            dates:
+              1: [1, 15, 29]
+              2: [12, 26]
+              3: [12, 26]
+              4: [9, 23]
+              5: [7, 21]
+              6: [4, 18]
+              7: [2, 16, 30]
+              8: [13, 27]
+              9: [10, 24]
+              10: [8, 22]
+              11: [5, 19]
+              12: [3, 17, 31]
+          zold:
+            dates:
+              4: [2, 16, 30]
+              5: [14, 28]
+              6: [11, 25]
+              7: [9, 23]
+              8: [6, 20]
+              9: [3, 17]
+              10: [1, 15, 29]
+              11: [12, 26]
+          fenyo:
+            dates:
+              1: [22]
+              2: [5]
+        streets:
+          - Áfonya utca
+          - Alma utca
+          - Aulich Lajos utca
+          - Balogh Ádám utca
+          - Barackos köz
+          - Barackos utca
+          - Bem József utca
+          - Beniczky köz
+          - Beniczky utca
+          - Berkenye utca
+          - Birs utca
+          - Bodza utca
+          - Boróka köz
+          - Cseresznyés utca
+          - Csobogó utca
+          - Dallam köz
+          - Dankó Pista utca
+          - Dera utca
+          - Diófa utca
+          - Dobogókői út
+          - Egres utca
+          - Eper köz
+          - Eper utca
+          - Fáy András köz
+          - Fáy András utca
+          - Felső Málna utca
+          - Felsőhegy utca
+          - Füge utca
+          - Fűzfa utca
+          - Gábor Áron köz
+          - Gábor Áron utca
+          - Galagonya köz
+          - Galagonya utca
+          - Garat utca
+          - Gesztenyés köz
+          - Gesztenyés utca
+          - Goethe köz
+          - Goethe utca
+          - Gólya utca
+          - Hársfa utca
+          - Hegyalja lejtő
+          - Hegyalja utca
+          - Hunyadi János utca
+          - Kisrét utca
+          - Kiss Ernő utca
+          - Knézits Károly utca
+          - Kokárda utca
+          - Kökény utca
+          - Körte utca
+          - Kossuth Lajos utca
+          - Kovács utca
+          - Középhegy utca
+          - Községháza utca
+          - Kurucz utca
+          - Lámpa utca
+          - Lázár Vilmos utca
+          - Luppa Vidor utca
+          - Málna utca
+          - Mandula utca
+          - Margitligeti út
+          - Meggyfa utca
+          - Meselia utca
+          - Mogyoró utca
+          - Molnár utca
+          - Nagyrét utca
+          - Nikola Tesla utca
+          - Otelló utca
+          - Papmalom utca
+          - Pataksor utca
+          - Plébánia utca
+          - Ravatalozó utca
+          - Ribizli utca
+          - Ringló utca
+          - Sicambria utca
+          - Sport utca
+          - Szabadság tér
+          - Szedres utca
+          - Szerb utca
+          - Szilva utca
+          - Sztojity Szteván utca
+          - Templom tér
+          - Török Ignác utca
+          - Vadvirág utca
+          - Varázshegy utca
+          - Vasvári Pál utca
+          - Vécsey Károly utca
+          - Verebes utca
+          - Vízesés utca
+          - Víztároló utca
+          - Vujicsics Tihamér utca
+          - Waldanelloch tér
+          - Watthay utca

@@ -1,0 +1,186 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2143_Kistarcsa_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Kistarcsa
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+collections:
+  szelektiv:
+    dates:
+      1: [6, 20]
+      2: [3, 17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [10, 24]
+      12: [8, 22]
+  zold:
+    dates:
+      3: [10, 24]
+      4: [7, 21]
+      5: [5, 19]
+      6: [2, 16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [8, 22]
+      10: [6, 20]
+      11: [3, 17]
+      12: [1, 15, 29]
+  fenyo:
+    dates:
+      1: [13, 27]
+      2: [10, 24]
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: I. körzet (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő
+        streets:
+          - Alig utca
+          - Aradi utca
+          - Arany János utca
+          - Árpád vezér utca
+          - Attila utca
+          - Aulich Lajos utca
+          - Bagolyvár út (Komáromi utca – Aulich Lajos utca között)
+          - Balassi Bálint utca
+          - Balczó István utca
+          - Baross Gábor utca
+          - Bartók Béla köz
+          - Bartók Béla utca
+          - Báthory utca
+          - Batthyány utca
+          - Béla utca
+          - Bellus József utca
+          - Bem utca
+          - Bercsényi utca
+          - Berényi utca
+          - Berkenye köz
+          - Berkenye utca
+          - Bocskai utca
+          - Boróka utca
+          - Borostyán utca
+          - Brassói utca
+          - Burillák Mihály utca
+          - Csalló köz
+          - Csömöri utca
+          - Damjanich utca
+          - Deák Ferenc utca
+          - Déryné utca
+          - Diófa utca
+          - Dózsa György utca
+          - Dr. Tibold József utca
+          - Eperjesi utca
+          - Fasor utca
+          - Fenyves utca
+          - Fitos Sándor utca
+          - Fonó utca
+          - Galagonya utca
+          - Gárdonyi Géza utca
+          - Harangvirág utca
+          - Határ út (Deák Ferenc utca – Hunyadi utca között)
+          - Heltai Jenő utca
+          - Holló utca (Nyíltárok utca – Fenyves utca között)
+          - Homok dűlő utca
+          - Honvéd utca
+          - Hősök tere
+          - Hunyadi utca (Határ út – Deák Ferenc utca között)
+          - Huszka Mihály utca
+          - Ibolya utca
+          - Ifjúság tér
+          - Iglói utca
+          - Iskola utca
+          - Jázmin utca
+          - Jókai utca
+          - Kamilla utca
+          - Kántor utca
+          - Kápolna utca
+          - Kassai utca
+          - Késmárki utca
+          - Kinizsi utca
+          - Király Andor utca
+          - Kölcsey Ferenc utca
+          - Kolozsvári utca
+          - Komáromi utca
+          - Kőrösi Csoma Sándor utca
+          - Kossuth Lajos utca
+          - Külső raktár körút
+          - Liget utca
+          - Liliom utca
+          - Lőcsei utca
+          - Magyar utca
+          - Malom utca
+          - Malomkő utca
+          - Mária utca
+          - Megyeri Margit utca
+          - Mezsgye utca
+          - Mikes Kelemen utca
+          - Mikszáth utca
+          - Mirtusz utca
+          - Móra Ferenc utca
+          - Móricz Zsigmond utca
+          - Munkácsy Mihály utca
+          - Nyíltárok utca
+          - Nyírfa utca
+          - Orgona sétány
+          - Ősz utca
+          - Petőfi utca
+          - Pozsonyi utca
+          - Rákóczi körút
+          - Raktár körút
+          - Raktár telep
+          - Rozmaring utca
+          - Rózsa utca
+          - Rozsnyói utca
+          - Sárkány utca
+          - Scheda Ferenc utca
+          - Simándi József utca
+          - Síp utca
+          - Sport utca
+          - Szabadság út
+          - Széchenyi utca
+          - Szent László út
+          - Szigetvári utca
+          - Telep utca
+          - Terézia utca
+          - Tó utca
+          - Toldi Miklós út
+          - Tulipán utca
+          - Tűzoltó utca
+          - Ungvár utca
+          - Váci Mihály utca
+          - Vadrózsa utca
+          - Vasút utca
+          - Vereckei utca
+          - Veres Péter utca
+          - Völgy utca
+          - Zrínyi utca
+          - Zsálya utca
+      - name: II. körzet (kedd)
+        collections:
+          vegyes:
+            weekly: kedd
+        streets:
+          - Andrássy utca
+          - Árpád utca
+          - Bagolyvár út (Aulich Lajos utca – Uzsoki utca között)
+          - Bethlen Gábor utca
+          - Dobó Katica köz
+          - Füleki utca
+          - Grassalkovich utca
+          - Harang utca
+          - Holló utca (Nyíltárok utca – Új utca között)
+          - Nagytarcsa utca
+          - Rét utca
+          - Rigómező utca
+          - Sólyom utca
+          - Temesvári utca
+          - Új utca
+          - Uzsoki utca

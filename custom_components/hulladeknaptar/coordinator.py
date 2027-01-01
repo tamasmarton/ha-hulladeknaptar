@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, timedelta
 from typing import Any
 
 from homeassistant.config_entries import ConfigEntry
@@ -13,22 +13,12 @@ from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, Upda
 from homeassistant.util import dt as dt_util
 
 from .bill import Bill, summary
-from .const import (
-    CONF_DISTRICT,
-    CONF_PROVIDER,
-    CONF_SLUG,
-    CONF_STREET,
-    CONF_TOWN,
-    DOMAIN,
-    KINDS,
-    LOGGER,
-    PROVIDER_SZELEKTIV,
-    RETRY_INTERVAL,
-    UPDATE_INTERVAL,
-)
+from .const import DOMAIN, KINDS, LOGGER, RETRY_INTERVAL, UPDATE_INTERVAL
+from .providers import async_get
 from .schedule import Days, Pickup, Place, PlaceNotFound, pickups
-from .source import Source, async_get_source
-from .szelektiv import async_get_szelektiv_source
+
+# Days left in a file of the integration when its user is told that there is no newer one
+RUNS_OUT = timedelta(days=14)
 
 type HulladekConfigEntry = ConfigEntry[HulladekCoordinator]
 
@@ -53,13 +43,6 @@ async def async_save_bills(hass: HomeAssistant, entry_id: str, bills: list[Bill]
     await bill_store(hass, entry_id).async_save([bill.as_dict() for bill in bills])
 
 
-def entry_source(hass: HomeAssistant, entry: ConfigEntry) -> Source:
-    """The source of a place."""
-    if entry.data.get(CONF_PROVIDER) == PROVIDER_SZELEKTIV:
-        return async_get_szelektiv_source(hass, entry.data[CONF_TOWN], entry.data[CONF_SLUG])
-    return async_get_source(hass)
-
-
 class HulladekCoordinator(DataUpdateCoordinator[Days]):
     """Days of every kind, sorted."""
 
@@ -68,8 +51,8 @@ class HulladekCoordinator(DataUpdateCoordinator[Days]):
     def __init__(self, hass: HomeAssistant, entry: HulladekConfigEntry) -> None:
         """Set up the place from the entry."""
         super().__init__(hass, LOGGER, config_entry=entry, name=entry.title, update_interval=UPDATE_INTERVAL)
-        self.place = Place(entry.data[CONF_TOWN], entry.data.get(CONF_STREET), entry.data.get(CONF_DISTRICT))
-        self.source = entry_source(hass, entry)
+        self.place = Place.from_data(entry.data)
+        self.source = async_get(hass, self.place.source)
         self._store = store(hass, entry.entry_id)
         self._years: dict[int, Days] = {}
         self.bills: list[Bill] = []
@@ -83,16 +66,17 @@ class HulladekCoordinator(DataUpdateCoordinator[Days]):
         self.bills = await async_load_bills(self.hass, self.config_entry.entry_id)
 
     async def _async_update_data(self) -> Days:
-        await self.source.async_check()
+        await self.source.async_check(self.place)
         self.update_interval = UPDATE_INTERVAL if self.source.available else RETRY_INTERVAL
         this_year = dt_util.now().year
         missing = False
-        for year, file in self.source.files.items():
+        for year, file in self.source.years(self.place).items():
             try:
-                self._years[year] = file.days(self.place)
+                days = file.days(self.place)
             except PlaceNotFound:  # keep the days we have
                 missing = True
-        self._report_missing(missing)
+            else:
+                self._years[year] = self._with_earlier(days, self._years.get(year, {}))
         # Last year's days are for the bill of its last quarter, which comes in January
         self._years = {year: days for year, days in self._years.items() if year >= this_year - 1}
         if not self._years and not self.source.available and self.source.last_sync is None:
@@ -102,11 +86,27 @@ class HulladekCoordinator(DataUpdateCoordinator[Days]):
             for year, days in self._years.items()
         }
         await self._store.async_save(saved)
-        return {kind: sorted(d for days in self._years.values() for d in days.get(kind, [])) for kind in KINDS}
+        kinds = {*self.source.kinds, *(kind for days in self._years.values() for kind in days)}
+        data = {kind: sorted(d for days in self._years.values() for d in days.get(kind, [])) for kind in KINDS if kind in kinds}
+        self._report("place_not_found", missing)
+        last = max((dates[-1] for dates in data.values() if dates), default=date.min)
+        self._report("runs_out", not self.source.online and not missing and last < dt_util.now().date() + RUNS_OUT)
+        return data
 
-    def _report_missing(self, missing: bool) -> None:
-        issue = f"place_not_found_{self.config_entry.entry_id}"
-        if not missing:
+    def _with_earlier(self, days: Days, known: Days) -> Days:
+        """Keep the days that are not published any more, where only the coming ones are."""
+        if not (first := self.source.first_day):
+            return days
+        return {
+            kind: [*(d for d in known.get(kind, []) if d < first), *days.get(kind, [])]
+            for kind in KINDS
+            if kind in days or kind in known
+        }
+
+    def _report(self, key: str, wrong: bool) -> None:
+        """Show or withdraw a repair."""
+        issue = f"{key}_{self.config_entry.entry_id}"
+        if not wrong:
             ir.async_delete_issue(self.hass, DOMAIN, issue)
             return
         ir.async_create_issue(
@@ -115,14 +115,16 @@ class HulladekCoordinator(DataUpdateCoordinator[Days]):
             issue,
             is_fixable=False,
             severity=ir.IssueSeverity.WARNING,
-            translation_key="place_not_found",
-            translation_placeholders={"place": self.place.name, "page": self.source.page},
+            translation_key=key,
+            translation_placeholders={"place": self.place.name, "page": self.source.credit(self.place)[1]},
         )
 
     @property
     def bill_summary(self) -> dict[str, Any] | None:
         """The coming bill and the known ones; None without a bill."""
-        return summary(self.bills, self.data, dt_util.now().date())
+        # A few weeks are not enough to count the collections of a quarter: then the weekday on the bill tells them
+        days = {} if self.source.rolling else self.data
+        return summary(self.bills, days, dt_util.now().date())
 
     @property
     def next_pickup(self) -> Pickup | None:

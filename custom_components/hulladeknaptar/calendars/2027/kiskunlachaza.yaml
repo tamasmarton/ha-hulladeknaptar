@@ -1,0 +1,46 @@
+# Forrás: https://www.dtkh.hu/dl/city/2740/2340_Kiskunlach%C3%A1za_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Kiskunlacháza
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  szelektiv:
+    dates:
+      1: [14, 28]
+      2: [11, 25]
+      3: [11, 25]
+      4: [8, 22]
+      5: [6, 20]
+      6: [3, 17]
+      7: [1, 15, 29]
+      8: [12, 26]
+      9: [9, 23]
+      10: [7, 21]
+      11: [4, 18]
+      12: [2, 16, 30]
+  zold:
+    dates:
+      3: [12, 26]
+      4: [9, 23]
+      5: [7, 21]
+      6: [4, 18]
+      7: [2, 16, 30]
+      8: [13, 27]
+      9: [10, 24]
+      10: [8, 22]
+      11: [5, 19]
+      12: [17]
+  fenyo:
+    dates:
+      1: [15, 29]
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Kiskunlacháza belterület (szerda)
+        collections:
+          vegyes:
+            weekly: szerda
+      - name: Kiskunlacháza kertváros (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő

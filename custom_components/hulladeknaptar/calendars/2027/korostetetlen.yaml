@@ -1,0 +1,23 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/Szelektiv-hulladekok-gyujtesenek-utemezese-2027-korostetetlen.pdf
+# A naptárban nincs zöldhulladék- és fenyőfajárat.
+town: Kőröstetétlen
+year: 2027
+provider: NHSZ Szolnok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: péntek
+  szelektiv:
+    dates:
+      1: [13]
+      2: [10]
+      3: [10]
+      4: [7]
+      5: [5]
+      6: [2, 30]
+      7: [28]
+      8: [25]
+      9: [22]
+      10: [20]
+      11: [17]
+      12: [15]

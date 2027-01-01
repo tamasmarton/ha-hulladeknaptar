@@ -1,0 +1,38 @@
+# Forrás: https://csobanka.hu/wp-content/uploads/2026/12/2014_Csobanka_Hulladeknaptar2027.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A táblázat már az áthelyezett napokat írja.
+town: Csobánka
+year: 2027
+provider: Collect Viridis
+page: https://collectviridis.hu
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [22]
+      2: [26]
+      3: [22]
+      4: [23]
+      5: [28]
+      6: [25]
+      7: [23]
+      8: [27]
+      9: [24]
+      10: [22]
+      11: [26]
+      12: [20]
+  zold:
+    dates:
+      3: [2]
+      4: [6]
+      5: [4]
+      6: [1]
+      7: [6]
+      8: [3]
+      9: [7]
+      10: [5]
+      11: [2]
+  fenyo:
+    dates:
+      1: [12, 26]

@@ -1,0 +1,43 @@
+# Forrás: https://home.collectviridis.hu/storage/pdf/2027/2080_Pilisjaszfalu_Hulladeknaptar2027.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# Az áthelyezett napok a naptár „Áthelyezés” sora szerint.
+town: Pilisjászfalu
+year: 2027
+provider: Collect Viridis
+page: https://collectviridis.hu
+collections:
+  vegyes:
+    weekly: péntek
+    dates:
+      1: [4]
+      12: [23]
+    except:
+      1: [1]
+      12: [24]
+  szelektiv:
+    dates:
+      1: [14]
+      2: [11]
+      3: [11]
+      4: [8]
+      5: [6]
+      6: [3]
+      7: [1]
+      8: [12]
+      9: [9]
+      10: [7]
+      11: [4]
+      12: [9]
+  zold:
+    dates:
+      4: [15, 29]
+      5: [27]
+      6: [24]
+      7: [22]
+      8: [19]
+      9: [16]
+      10: [28]
+      11: [11, 25]
+  fenyo:
+    dates:
+      1: [7, 21]

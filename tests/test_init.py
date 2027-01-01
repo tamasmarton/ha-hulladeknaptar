@@ -55,15 +55,15 @@ async def test_no_days_left(hass, source, entry, freezer):
 @pytest.mark.parametrize(
     ("start", "at", "title"),
     [
-        ("2027-01-04 17:00:00+01:00", "2027-01-04 18:00:00+01:00", "Holnap viszik: vegyes, szelektív"),
+        ("2027-01-04 17:00:00+01:00", "2027-01-04 19:00:00+01:00", "Holnap viszik: vegyes, szelektív"),
         ("2027-01-05 04:00:00+01:00", "2027-01-05 04:45:00+01:00", "Ma viszik: vegyes, szelektív"),
-        ("2027-01-05 17:00:00+01:00", "2027-01-05 18:00:00+01:00", None),
+        ("2027-01-05 17:00:00+01:00", "2027-01-05 19:00:00+01:00", None),
         ("2027-01-06 04:00:00+01:00", "2027-01-06 04:45:00+01:00", None),
     ],
 )
 async def test_reminders(hass, source, entry, freezer, start, at, title):
     hass.config.language = "hu"
-    hass.config_entries.async_update_entry(entry, options={**DEFAULT_OPTIONS, "targets": ["notify.phone"]})
+    hass.config_entries.async_update_entry(entry, options={**DEFAULT_OPTIONS, "morning": True, "targets": ["notify.phone"]})
     calls = async_mock_service(hass, "notify", "send_message")
     await _setup(hass, entry, freezer, start)
     await _tick(hass, freezer, at)
@@ -72,15 +72,21 @@ async def test_reminders(hass, source, entry, freezer, start, at, title):
 
 async def test_reminder_without_device(hass, source, entry, freezer):
     await _setup(hass, entry, freezer, "2027-01-04 17:00:00+01:00")
-    await _tick(hass, freezer, "2027-01-04 18:00:00+01:00")
+    await _tick(hass, freezer, "2027-01-04 19:00:00+01:00")
     shown = hass.data["persistent_notification"]
     assert [n["title"] for n in shown.values()] == ["Collected tomorrow: general waste, recycling"]
+
+
+async def test_no_reminder_in_the_morning_by_default(hass, source, entry, freezer):
+    await _setup(hass, entry, freezer, "2027-01-05 04:00:00+01:00")
+    await _tick(hass, freezer, "2027-01-05 04:45:00+01:00")
+    assert not hass.data.get("persistent_notification")
 
 
 async def test_reminder_switched_off(hass, source, entry, freezer):
     hass.config_entries.async_update_entry(entry, options={**DEFAULT_OPTIONS, "evening": False})
     await _setup(hass, entry, freezer, "2027-01-04 17:00:00+01:00")
-    await _tick(hass, freezer, "2027-01-04 18:00:00+01:00")
+    await _tick(hass, freezer, "2027-01-04 19:00:00+01:00")
     assert not hass.data.get("persistent_notification")
 
 

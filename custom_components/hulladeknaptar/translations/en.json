@@ -2,23 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "Provider",
-        "description": "Who collects your waste?",
-        "menu_options": {
-          "vertikal": "VERTIKAL Group",
-          "szelektiv": "Szelektív Nonprofit Kft."
-        }
-      },
-      "szelektiv": {
         "title": "Town",
-        "description": "Choose from [the towns]({page}) of Szelektív Nonprofit Kft.",
-        "data": {
-          "town": "Town"
-        }
-      },
-      "vertikal": {
-        "title": "Town",
-        "description": "Choose from the towns in [the calendar of VERTIKAL Group]({page}).",
+        "description": "Choose from the towns of [VERTIKAL Group]({page}) and [Szelektív Nonprofit Kft.]({szelektiv}), those added by the community, and Budaörs.",
         "data": {
           "town": "Town"
         }
@@ -30,16 +15,23 @@
           "street": "Street"
         }
       },
+      "street_or_district": {
+        "title": "Street",
+        "description": "{town} has several districts. If your street is not on the list, leave it empty: then you can choose the district.",
+        "data": {
+          "street": "Street"
+        }
+      },
       "district": {
         "title": "District",
-        "description": "{street} belongs to more than one district. Which one is yours?",
+        "description": "**{about}**\n\nMore than one district is possible here. Which one is yours?",
         "data": {
           "district": "District"
         }
       },
       "reminders": {
         "title": "Reminders",
-        "description": "The bin has to be out by 5:00 on the day of the collection.",
+        "description": "The bin has to be out by {out_by} on the day of the collection.",
         "data": {
           "evening": "Remind on the evening before",
           "evening_time": "Time in the evening",
@@ -53,13 +45,13 @@
       }
     },
     "abort": {
-      "already_configured": "This place is already set up.",
-      "cannot_connect": "The calendar cannot be downloaded now. Try again later."
+      "already_configured": "This place is already set up."
     },
     "error": {
       "not_in_list": "Choose from the list.",
+      "unavailable": "Not available now: {missing}. Some towns may be missing from the list. If yours is one of them, try again later.",
+      "cannot_connect": "The calendar cannot be downloaded now. Try again later.",
       "no_calendar": "The provider's site has no calendar of this town for this year or the next one.",
-      "not_reachable": "The calendar of the town cannot be downloaded now. Try again later.",
       "not_understood": "The calendar of this town cannot be read with certainty, for example because it has several districts."
     }
   },
@@ -75,7 +67,7 @@
       },
       "reminders": {
         "title": "Reminders",
-        "description": "The bin has to be out by 5:00 on the day of the collection.",
+        "description": "The bin has to be out by {out_by} on the day of the collection.",
         "data": {
           "evening": "Remind on the evening before",
           "evening_time": "Time in the evening",
@@ -143,6 +135,15 @@
       "szelektiv": {
         "name": "Recycling"
       },
+      "papir": {
+        "name": "Paper"
+      },
+      "muanyag": {
+        "name": "Plastic"
+      },
+      "uveg": {
+        "name": "Glass"
+      },
       "zold": {
         "name": "Garden waste"
       },
@@ -161,6 +162,10 @@
     "place_not_found": {
       "title": "{place} is not in the new waste calendar",
       "description": "The provider's calendar does not have {place}. It may have been renamed or moved to another district. Check [the calendar]({page}), then delete this place from the integration and add it again. Until then the days already known stay valid."
+    },
+    "runs_out": {
+      "title": "{place}: the known collection days run out",
+      "description": "Next year's calendar is not in the shared collection yet. The integration keeps looking for it and downloads it as soon as it is there; you do not have to do anything. If it is already on [the provider's page]({page}), you can send it in: the project's page tells how."
     }
   }
 }

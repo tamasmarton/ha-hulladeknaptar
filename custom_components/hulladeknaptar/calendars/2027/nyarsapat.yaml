@@ -1,0 +1,38 @@
+# Forrás: https://www.dtkh.hu/dl/city/2758/2712_Ny%C3%A1rsap%C3%A1t_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Nyársapát
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: csütörtök
+  szelektiv:
+    dates:
+      1: [7, 21]
+      2: [4, 18]
+      3: [4, 18]
+      4: [1, 15, 29]
+      5: [13, 27]
+      6: [10, 24]
+      7: [8, 22]
+      8: [5, 19]
+      9: [2, 16, 30]
+      10: [14, 28]
+      11: [11, 25]
+      12: [9, 23]
+  zold:
+    dates:
+      2: [19]
+      3: [19]
+      4: [16]
+      5: [14]
+      6: [11]
+      7: [9]
+      8: [6]
+      9: [3]
+      10: [1, 29]
+      11: [26]
+      12: [24]
+  fenyo:
+    dates:
+      1: [5, 22]

@@ -1,0 +1,39 @@
+# Forrás: https://www.dtkh.hu/dl/city/2103/2241_S%C3%BClys%C3%A1p_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Sülysáp
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [13, 27]
+      2: [10, 24]
+      3: [10, 24]
+      4: [7, 21]
+      5: [5, 19]
+      6: [2, 16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [8, 22]
+      10: [6, 20]
+      11: [3, 17]
+      12: [1, 15, 29]
+  zold:
+    dates:
+      1: [20]
+      2: [17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [24]
+      12: [22]
+  fenyo:
+    dates:
+      1: [6, 20]

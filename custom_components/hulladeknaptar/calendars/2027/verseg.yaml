@@ -1,0 +1,40 @@
+# Forrás: https://szelektivkft.hu/megtekintes/968
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A naptár nem írja, mikor viszik a január 1-jei (péntek) vegyest, ezért itt a rendes napján áll.
+town: Verseg
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: péntek
+  szelektiv:
+    dates:
+      1: [18]
+      2: [22]
+      3: [22]
+      4: [19]
+      5: [17]
+      6: [21]
+      7: [19]
+      8: [16]
+      9: [20]
+      10: [18]
+      11: [22]
+      12: [20]
+  zold:
+    dates:
+      3: [3]
+      4: [7]
+      5: [5]
+      6: [2]
+      7: [7]
+      8: [4]
+      9: [1]
+      10: [6]
+      11: [3]
+      12: [1]
+  fenyo:
+    dates:
+      1: [21]
+      2: [4]

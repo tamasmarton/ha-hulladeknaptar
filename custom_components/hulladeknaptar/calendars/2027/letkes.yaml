@@ -1,0 +1,36 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/hulladeknaptar-2027-letkes.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Letkés
+year: 2027
+provider: NHSZ Zounok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [2, 15]
+      2: [12]
+      3: [12]
+      4: [9]
+      5: [7]
+      6: [4]
+      7: [2, 30]
+      8: [27]
+      9: [24]
+      10: [22]
+      11: [19]
+      12: [17]
+  zold:
+    dates:
+      4: [1, 29]
+      5: [27]
+      6: [24]
+      7: [22]
+      8: [19]
+      9: [16]
+      10: [14]
+      11: [11]
+  fenyo:
+    dates:
+      1: [7]

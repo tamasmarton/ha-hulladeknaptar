@@ -1,0 +1,39 @@
+# Forrás: https://szelektivkft.hu/megtekintes/982
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Tóalmás
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [8, 22]
+      2: [5, 19]
+      3: [5, 19]
+      4: [2, 16, 30]
+      5: [14, 28]
+      6: [11, 25]
+      7: [9, 23]
+      8: [6, 20]
+      9: [3, 17]
+      10: [1, 15, 29]
+      11: [12, 26]
+      12: [10, 24]
+  zold:
+    dates:
+      3: [11]
+      4: [8]
+      5: [6]
+      6: [3]
+      7: [15]
+      8: [12]
+      9: [9]
+      10: [7]
+      11: [4]
+      12: [2]
+  fenyo:
+    dates:
+      1: [14]
+      2: [11]

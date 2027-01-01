@@ -1,0 +1,38 @@
+# Forrás: https://www.dtkh.hu/dl/city/2729/2317_Szigetcs%C3%A9p_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Szigetcsép
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [11, 25]
+      2: [8, 22]
+      3: [8, 22]
+      4: [5, 19]
+      5: [3, 17, 31]
+      6: [14, 28]
+      7: [12, 26]
+      8: [9, 23]
+      9: [6, 20]
+      10: [4, 18]
+      11: [1, 15, 29]
+      12: [13, 27]
+  zold:
+    dates:
+      2: [24]
+      3: [24]
+      4: [21]
+      5: [19]
+      6: [16]
+      7: [14]
+      8: [11]
+      9: [8]
+      10: [6]
+      11: [3]
+      12: [1, 29]
+  fenyo:
+    dates:
+      1: [13, 27]

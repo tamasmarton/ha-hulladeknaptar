@@ -1,0 +1,37 @@
+# Forrás: https://home.collectviridis.hu/storage/pdf/2027/2072_Zsambek_Hulladeknaptar2027.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A december 1., 15. és 29-i szelektív nap a naptárban így szerepel, pedig november 24. után a kéthetes rend december 8. és 22. lenne.
+town: Zsámbék
+year: 2027
+provider: Collect Viridis
+page: https://collectviridis.hu
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [6, 20]
+      2: [3, 17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [10, 24]
+      12: [1, 15, 29]
+  zold:
+    dates:
+      4: [7, 21]
+      5: [5, 19]
+      6: [2, 16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [8, 22]
+      10: [6, 20]
+      11: [3, 17]
+  fenyo:
+    dates:
+      1: [13, 27]

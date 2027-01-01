@@ -1,0 +1,412 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/Szelektiv-hulladekok-gyujtesenek-utemezese-2027-abony.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# Néhány utca (például Szolnoki út, Táborhegy dűlő, Kécskei út) a naptárban két nap listáján is szerepel, vagy kétszer áll.
+town: Abony
+year: 2027
+provider: NHSZ Szolnok
+page: https://nhszszolnok.hu
+zonings:
+  - name: Hulladékgyűjtési körzet
+    districts:
+      - name: Hétfő
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [4, 18]
+              2: [1, 15]
+              3: [1, 15, 29]
+              4: [12, 26]
+              5: [10, 24]
+              6: [7, 21]
+              7: [5, 19]
+              8: [2, 16, 30]
+              9: [13, 27]
+              10: [11, 25]
+              11: [8, 22]
+              12: [6, 20]
+          zold:
+            dates:
+              3: [8, 22]
+              4: [5, 19]
+              5: [3, 17, 31]
+              6: [14, 28]
+              7: [12, 26]
+              8: [9, 23]
+              9: [6, 20]
+              10: [4, 18]
+              11: [1, 15, 29]
+              12: [13]
+          fenyo:
+            dates:
+              1: [18]
+        streets:
+          - Ady E. utca
+          - Aulich L. utca
+          - Bajtárs utca
+          - Béke utca
+          - Bodócs köz
+          - Dembinszky utca
+          - Füzéres dűlő
+          - Gábor Á. utca
+          - Gárdonyi G. utca
+          - Hermann O. utca
+          - Hold utca
+          - Homok utca
+          - Hunyadi J. utca
+          - Illyés Gy. utca
+          - József A. utca
+          - Kiss E. utca
+          - Knezich K. utca
+          - Kodály Z. utca
+          - Könyök utca
+          - Körte utca
+          - Lázár V. utca
+          - Magtár utca
+          - Mária T. utca
+          - Mártírok útja
+          - Méri I. utca
+          - Mikes K. utca
+          - Mogyoró utca
+          - Mónus I. utca
+          - Munkás utca
+          - Nép út
+          - Névtelen utca
+          - Nyári P. utca
+          - Nyírfa utca
+          - Park utca
+          - Piszke utca
+          - Rózsás dűlő
+          - Semmelweis utca
+          - Szamóca utca
+          - Szent Margit utca
+          - Szilva utca
+          - Szolnoki út
+          - Temető utca
+          - Tószegi út
+          - Tóth Á. utca
+          - Vasút dűlő
+          - Vécsey K. utca
+          - Viola utca
+      - name: Kedd
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [5, 19]
+              2: [2, 16]
+              3: [2, 16, 30]
+              4: [13, 27]
+              5: [11, 25]
+              6: [8, 22]
+              7: [6, 20]
+              8: [3, 17, 31]
+              9: [14, 28]
+              10: [12, 26]
+              11: [9, 23]
+              12: [7, 21]
+          zold:
+            dates:
+              3: [9, 23]
+              4: [6, 20]
+              5: [4, 18]
+              6: [1, 15, 29]
+              7: [13, 27]
+              8: [10, 24]
+              9: [7, 21]
+              10: [5, 19]
+              11: [2, 16, 30]
+              12: [14]
+          fenyo:
+            dates:
+              1: [19]
+        streets:
+          - Abonyi L. utca
+          - Antos J. utca
+          - Árpád utca
+          - Attila utca
+          - Bajza J. utca
+          - Berzsenyi D. utca
+          - Bezerédi I. utca
+          - Blaskovics utca
+          - Bolyai J. utca
+          - Budai N. A. utca
+          - Corvin J. utca
+          - Cserép utca
+          - Csillag Zs. utca
+          - Damjanich J. utca
+          - Darabos dűlő
+          - Dobó I. utca
+          - Dugovics T. út
+          - Egressy G. utca
+          - Esze T. utca
+          - Fadrusz J. utca
+          - Gaál Miklós utca
+          - Gergely utca
+          - Haladás utca
+          - Honvéd utca
+          - Ibolya utca
+          - József utca
+          - Károly R. utca
+          - Kasza utca
+          - Katona J. utca
+          - Kazinczy F. utca
+          - Kinizsi P. utca
+          - Kisfaludy K. utca
+          - Klapka Gy. utca
+          - Kossuth L. utca
+          - Koszta J. utca
+          - Lenkey J. utca
+          - Liget utca
+          - Losonczy I. utca
+          - Lovassy S. utca
+          - Lukács utca
+          - Magyar B. utca
+          - Nagy L. utca
+          - Nagysándor J. utca
+          - Piócás dűlő
+          - Prohászka utca
+          - Szabadság utca
+          - Szegfű utca
+          - Szeretet utca
+          - Szilágyi D. utca
+          - Szt. László utca
+          - Thököly I. utca
+          - Toldi M. utca
+          - Újszászi út
+          - Vak Bottyán utca
+          - Vasvári P. utca
+          - Vörösmarty M. utca
+          - Zoltán utca
+          - Zrínyi M. utca
+      - name: Szerda
+        collections:
+          vegyes:
+            weekly: szerda
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+          zold:
+            dates:
+              3: [10, 24]
+              4: [7, 21]
+              5: [5, 19]
+              6: [2, 16, 30]
+              7: [14, 28]
+              8: [11, 25]
+              9: [8, 22]
+              10: [6, 20]
+              11: [3, 17]
+              12: [1, 15]
+          fenyo:
+            dates:
+              1: [20]
+        streets:
+          - András utca
+          - Balassi B. utca
+          - Batthyány L. utca
+          - Bem J. utca
+          - Bercsényi M. utca
+          - Bicskei utca
+          - Bihari J. utca
+          - Csokonay M. utca
+          - Deák F. utca
+          - Dr. Hirn M. utca
+          - Ferenc utca
+          - Forró E. utca
+          - Garay J. utca
+          - Harkányi F. utca
+          - Hársfa utca
+          - Hóvirág utca
+          - Jókai utca
+          - Jósika utca
+          - Kaffka M. utca
+          - Kemény Zs. utca
+          - Kiss Mih. dűlő
+          - Kölcsey F. utca
+          - Kosztolányi utca
+          - Köztársaság utca
+          - Lődomb utca
+          - Lóherés dűlő
+          - Mária utca
+          - Móra F. utca
+          - Október 6. utca
+          - Pál utca
+          - Radák K. utca
+          - Rózsa utca
+          - Simonfy utca
+          - Somogyi I. utca
+          - Szabadságharcos utca
+          - Szelei út
+          - Szemere B. utca
+          - Szolnoki út
+          - Szondi Gy. utca
+          - Táborhegy dűlő
+          - Táncsics M. utca
+          - Tavasz utca
+          - Tinódi utca
+          - Tomori P. utca
+          - Török I. út
+          - Török I. utca
+          - Világosság utca
+          - Világszabadság utca
+          - Wekerle S. utca
+      - name: Csütörtök
+        collections:
+          vegyes:
+            weekly: csütörtök
+          szelektiv:
+            dates:
+              1: [7, 21]
+              2: [4, 18]
+              3: [4, 18]
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+              12: [9, 23]
+          zold:
+            dates:
+              3: [11, 25]
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+              12: [2, 16]
+          fenyo:
+            dates:
+              1: [21]
+        streets:
+          - Antal utca
+          - Apponyi A. utca
+          - Arany J. utca
+          - Bajcsy-Zs. E. utca
+          - Báthori I. utca
+          - Bethlen G. utca
+          - Bicskei út
+          - Bocskai I. utca
+          - Buzgány dűlő
+          - Ceglédi út
+          - Cserép út
+          - Csillag Zs. út
+          - Cuczor G. utca
+          - Degré A. utca
+          - Dorottya utca
+          - Dózsa Gy. utca
+          - Endre utca
+          - Eötvös J. utca
+          - Erkel F. utca
+          - Erzsébet királyné utca
+          - Imre utca
+          - Irányi D. utca
+          - János utca
+          - Kálvin J. utca
+          - Kécskei út
+          - Kőrösi Cs. S. utca
+          - Kossuth tér
+          - Luther Márton utca
+          - Madách I. utca
+          - Mária út
+          - Márk utca
+          - Mikszáth K. utca
+          - Munkácsy M. utca
+          - Nagykőrösi út
+          - Pázmány P. utca
+          - Péter utca
+          - Petőfi S. utca
+          - Ráday I. utca
+          - Radnóti M. utca
+          - Rákóczi F. utca
+          - Sashalom dűlő
+          - Szabolcska M. utca
+          - Szapáry utca
+          - Széchenyi I. utca
+          - Szilágyi E. utca
+          - Tabán utca
+          - Tamási Á. út
+          - Tompa M. utca
+          - Türr I. utca
+          - Vasút út
+          - Wesselényi M. utca
+      - name: Péntek
+        collections:
+          vegyes:
+            weekly: péntek
+          szelektiv:
+            dates:
+              1: [8, 22]
+              2: [5, 19]
+              3: [5, 19]
+              4: [2, 16, 30]
+              5: [14, 28]
+              6: [11, 25]
+              7: [9, 23]
+              8: [6, 20]
+              9: [3, 17]
+              10: [1, 15, 29]
+              11: [12, 26]
+              12: [10, 24]
+          zold:
+            dates:
+              3: [12, 26]
+              4: [9, 23]
+              5: [7, 21]
+              6: [4, 18]
+              7: [2, 16, 30]
+              8: [13, 27]
+              9: [10, 24]
+              10: [8, 22]
+              11: [5, 19]
+              12: [3, 17]
+          fenyo:
+            dates:
+              1: [22]
+        streets:
+          - 4-es számú főút
+          - Akácos utca
+          - Alkotás utca
+          - Alkotmány utca
+          - Baross G. utca
+          - Bartók B. utca
+          - Csiky G. utca
+          - Függetlenség utca
+          - Hunor utca
+          - Jázmin utca
+          - Jólét utca
+          - Juhász Gy. utca
+          - Kapisztrán J. utca
+          - Kécskei út
+          - Mátyás király utca
+          - Móricz Zs. utca
+          - Reform utca
+          - Sashalom dűlő
+          - Somogyi Béla utca
+          - Székely B. utca
+          - Szövetkezet utca
+          - Tamási Á. utca
+          - Téglagyár utca
+          - Tulipán utca
+          - Újvilág utca
+          - Vajda J. utca
+          - Vasút út

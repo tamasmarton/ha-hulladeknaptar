@@ -1,0 +1,38 @@
+# Forrás: https://www.dtkh.hu/dl/city/2742/2345_Apaj_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Apaj
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [6, 20]
+      2: [3, 17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [10, 24]
+      12: [8, 22]
+  zold:
+    dates:
+      2: [2]
+      3: [2, 30]
+      4: [27]
+      5: [25]
+      6: [22]
+      7: [20]
+      8: [17]
+      9: [14]
+      10: [12]
+      11: [9]
+      12: [7]
+  fenyo:
+    dates:
+      1: [5, 19]

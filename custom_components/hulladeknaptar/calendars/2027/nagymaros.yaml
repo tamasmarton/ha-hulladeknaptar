@@ -1,0 +1,184 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/hulladeknaptar-2027-nagymaros.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Nagymaros
+year: 2027
+provider: NHSZ Zounok
+page: https://nhszszolnok.hu
+collections:
+  szelektiv:
+    dates:
+      1: [8, 22]
+      2: [5, 19]
+      3: [5, 19]
+      4: [2, 16, 30]
+      5: [14, 28]
+      6: [11, 25]
+      7: [9, 23]
+      8: [6, 20]
+      9: [3, 17]
+      10: [1, 15, 29]
+      11: [12, 26]
+      12: [10, 24]
+  zold:
+    dates:
+      3: [8, 22]
+      4: [5, 19]
+      5: [3, 17, 31]
+      6: [14, 28]
+      7: [12, 26]
+      8: [9, 23]
+      9: [6, 20]
+      10: [4, 18]
+      11: [1, 15, 29]
+  fenyo:
+    dates:
+      1: [11, 25]
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Hétfő
+        collections:
+          vegyes:
+            weekly: hétfő
+        streets:
+          - Elsővölgy utca
+          - Kittenberger Kálmán utca
+          - Pállya Celesztin utca
+          - Rákóczi Ferenc utca
+          - Váci út
+      - name: Kedd
+        collections:
+          vegyes:
+            weekly: kedd
+        streets:
+          - Akácos utca
+          - Arany János utca
+          - Aranyos utca
+          - Árpád utca
+          - Babits Mihály utca
+          - Barackvirág utca
+          - Béla király sétány
+          - Bodza utca
+          - Bogyó utca
+          - Bokor utca
+          - Bokréta utca
+          - Csillag utca
+          - Csokonai Vitéz Mihály utca
+          - Deák Ferenc utca
+          - Dézsma utca
+          - Diófa utca
+          - Duna utca
+          - Erdőszél utca
+          - Felsőmező utca
+          - Fő tér
+          - Foglár dűlő
+          - Forrás köz
+          - Galagonya utca
+          - Gesztenye sor
+          - Gesztenye utca
+          - Gyár utca
+          - Gyöngyvirág utca
+          - Halász utca
+          - Hársfa utca
+          - Hatlópatak utca
+          - Hegy utca (a Fehérhegy utcai elágazás felett)
+          - Hegyalja utca
+          - Hell Ferenc utca
+          - Hold utca
+          - Hóvirág utca
+          - Inda utca
+          - Ipolysági utca
+          - János-hegy dűlő
+          - Jókai Mór utca
+          - Kaci utca
+          - Kálvária domb
+          - Kálvária utca
+          - Kamilla utca
+          - Kantár utca
+          - Kassák Lajos utca
+          - Kasvirág köz
+          - Katica sétány
+          - Király utca
+          - Királykút utca
+          - Kisújhegy utca
+          - Köbölvölgy dűlő
+          - Komáromi utca
+          - Kóspallagi út
+          - Kossuth sor
+          - Latorvölgy
+          - Latorvölgy utca
+          - Lejtő utca
+          - Lihegő utca
+          - Liliom utca
+          - Magyar utca
+          - Magyarvölgy dűlő
+          - Mainzi utca
+          - Málna utca
+          - Mező utca
+          - Mihály utca
+          - Millennium sor
+          - Nagyhenc dűlő
+          - Nap utca
+          - Napsugár utca
+          - Nárcisz köz
+          - Nefelejcs köz
+          - Német utca
+          - Nimród utca
+          - Nyár utca
+          - Nyereg utca
+          - Őszapó utca
+          - Őz utca
+          - Pacsirta utca
+          - Pagony utca
+          - Panoráma út
+          - Pata sor
+          - Pince utca
+          - Pinty utca
+          - Pipacs köz
+          - Radnóti Miklós utca
+          - Rókavár köz
+          - Rózsa utca
+          - Sas utca
+          - Selmecbánya utca
+          - Sóhegy utca
+          - Sólyomszigeti út
+          - Szálloda út
+          - Szamaras hegy
+          - Szamaras utca
+          - Szarvas köz
+          - Széchenyi sétány
+          - Szekér utca
+          - Szív utca
+          - Szőlő utca
+          - Tamási Áron utca
+          - Tavasz utca
+          - Tégla utca
+          - Tücsök utca
+          - Tulipán utca
+          - Új utca
+          - Vadász utca
+          - Vadrózsa utca
+          - Vándor utca
+          - Villa sor
+          - Viola utca
+          - Visegrádi utca
+          - Völgy utca
+          - Zöldfa utca
+          - Zoltán utca
+          - Zug utca
+      - name: Szerda
+        collections:
+          vegyes:
+            weekly: szerda
+        streets:
+          - Dózsa György út
+          - Fehérhegy utca
+          - Hegy utca (a Fehérhegy utcai elágazásig)
+          - István tér
+          - Molnár utca
+          - Monsberger tér
+          - Rigó-hegy dűlő
+          - Rigóhegy utca
+          - Szent Imre herceg tér
+          - Szent Mihály utca
+          - Vasút utca

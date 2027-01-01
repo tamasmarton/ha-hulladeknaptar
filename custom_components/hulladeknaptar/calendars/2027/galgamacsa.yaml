@@ -1,0 +1,36 @@
+# Forrás: https://szelektivkft.hu/megtekintes/974
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Galgamácsa
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [11]
+      2: [8]
+      3: [8]
+      4: [12]
+      5: [10]
+      6: [14]
+      7: [12]
+      8: [9]
+      9: [13]
+      10: [11]
+      11: [8]
+      12: [13]
+  zold:
+    dates:
+      4: [12]
+      5: [10]
+      6: [14]
+      7: [12]
+      8: [9]
+      9: [13]
+      10: [11]
+      11: [8]
+  fenyo:
+    dates:
+      1: [20, 27]

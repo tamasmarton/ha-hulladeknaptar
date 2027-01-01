@@ -1,0 +1,193 @@
+# Forrás: https://szelektivkft.hu/megtekintes/979
+# Januárban a zöldhulladékkal együtt a fenyőfát is elviszik.
+town: Tura
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+zonings:
+  - name: Hulladékgyűjtési körzet
+    districts:
+      - name: Tura I.
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [11, 25]
+              2: [8, 22]
+              3: [8, 22]
+              4: [5, 19]
+              5: [3, 17, 31]
+              6: [14, 28]
+              7: [12, 26]
+              8: [9, 23]
+              9: [6, 20]
+              10: [4, 18]
+              11: [1, 15, 29]
+              12: [13, 27]
+          zold:
+            dates:
+              1: [4, 18]
+              2: [1, 15]
+              3: [1, 15, 29]
+              4: [12, 26]
+              5: [10, 24]
+              6: [7, 21]
+              7: [5, 19]
+              8: [2, 16, 30]
+              9: [13, 27]
+              10: [11, 25]
+              11: [8, 22]
+              12: [6, 20]
+        streets:
+          - Ady Endre utca
+          - Alkotmány utca
+          - Álmos köz
+          - Árpád utca
+          - Bacsó Béla utca
+          - Bajcsy-Zsilinszky utca
+          - Bartók Béla tér
+          - Bartók Béla utca
+          - Béke utca
+          - Bem József utca
+          - Búbosbanka utca
+          - Damjanich János utca
+          - Dobó István utca
+          - Dózsa György utca
+          - Dr. Főző József köz
+          - Dr. Király János utca
+          - Elnök út
+          - Előd köz
+          - Emese utca
+          - Éva utca
+          - Fácán utca
+          - Fő út
+          - Fürjecske utca
+          - Fűzfa utca
+          - Galábos utca
+          - Galga utca
+          - Galgahévízi utca
+          - Gerle köz
+          - Harkály utca
+          - Hatvani út
+          - Hevesy György utca
+          - Hőforrás utca
+          - Honvéd utca
+          - Ibolya utca
+          - Ipartelep utca
+          - József Attila köz
+          - József Attila utca
+          - Kaszinó tér
+          - Katona utca
+          - Kenderföld utca
+          - Köztársaság utca
+          - Lehel utca
+          - Madách Imre utca
+          - Magdolna utca
+          - Mária utca
+          - Móricz Zsigmond utca
+          - Nefelejcs utca
+          - Nyárfa utca
+          - Pacsirta utca
+          - Patak utca
+          - Petőfi Sándor tér
+          - Puskin tér
+          - Radnóti Miklós utca
+          - Rákóczi Ferenc utca
+          - Rozgonyi utca
+          - Rózsa utca
+          - Seregély utca
+          - Szabadság utca
+          - Szajkó utca
+          - Széchenyi István utca
+          - Szegfű utca
+          - Szele Andor utca
+          - Szent István út
+          - Szent István utca
+          - Szent János sor
+          - Szőlő utca
+          - Tabán út
+          - Templom köz
+          - Thököly utca
+          - Tó köz
+          - Toldi Miklós utca
+          - Tövis utca
+          - Turul utca
+          - Újhegy köz
+          - Vasút utca
+          - Verseny utca
+          - Ybl Miklós utca
+      - name: Tura II.
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [12, 26]
+              2: [9, 23]
+              3: [9, 23]
+              4: [6, 20]
+              5: [4, 18]
+              6: [1, 15, 29]
+              7: [13, 27]
+              8: [10, 24]
+              9: [7, 21]
+              10: [5, 19]
+              11: [2, 16, 30]
+              12: [14, 28]
+          zold:
+            dates:
+              1: [5, 19]
+              2: [2, 16]
+              3: [2, 16, 30]
+              4: [13, 27]
+              5: [11, 25]
+              6: [8, 22]
+              7: [6, 20]
+              8: [3, 17, 31]
+              9: [14, 28]
+              10: [12, 26]
+              11: [9, 23]
+              12: [7, 21]
+        streets:
+          - Akácos utca
+          - Alsóerdő sor
+          - Aradi Vértanúk útja
+          - Arany János utca
+          - Báthori István utca
+          - Bocskai István utca
+          - Cinka Panna utca
+          - Csendes utca
+          - Dankó Pista utca
+          - Délibáb utca
+          - Erdész utca
+          - Fráter Lóránd utca
+          - Gábor Áron utca
+          - Gyóni Géza utca
+          - Hajnal utca
+          - Határ utca
+          - Holló köz
+          - Hősök útja
+          - Iskola utca
+          - Jókai Mór utca
+          - Kossuth Lajos út
+          - Liszt Ferenc utca
+          - Mártírok útja
+          - Munkácsy Mihály utca
+          - Nyár utca
+          - Park utca
+          - Radics Béla utca
+          - Régi Vásártér utca
+          - Sport utca
+          - Szövetség utca
+          - Táncsics köz
+          - Táncsics Mihály út
+          - Tárogató utca
+          - Tavasz utca
+          - Temető köz
+          - Temető utca
+          - Tüzér utca
+          - Vácszentlászlói út
+          - Vásár utca
+          - Vörösmarty utca
+          - Zsámboki utca

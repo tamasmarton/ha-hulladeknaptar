@@ -1,0 +1,36 @@
+# Forrás: https://www.dtkh.hu/dl/city/2748/2365_In%C3%A1rcs_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Inárcs
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: péntek
+  szelektiv:
+    dates:
+      1: [20]
+      2: [17]
+      3: [17]
+      4: [14]
+      5: [12]
+      6: [9]
+      7: [7]
+      8: [4]
+      9: [1, 29]
+      10: [27]
+      11: [24]
+      12: [22]
+  zold:
+    dates:
+      3: [19]
+      4: [16]
+      5: [14]
+      6: [11]
+      7: [9]
+      8: [6]
+      9: [3]
+      10: [1, 29]
+      11: [26]
+  fenyo:
+    dates:
+      1: [8, 22]

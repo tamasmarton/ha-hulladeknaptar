@@ -1,0 +1,36 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/hulladeknaptar-2027-kemence.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Kemence
+year: 2027
+provider: NHSZ Zounok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [25]
+      2: [22]
+      3: [22]
+      4: [19]
+      5: [17]
+      6: [14]
+      7: [12]
+      8: [9]
+      9: [6]
+      10: [4]
+      11: [1, 29]
+      12: [27]
+  zold:
+    dates:
+      4: [6]
+      5: [4]
+      6: [1, 29]
+      7: [27]
+      8: [24]
+      9: [21]
+      10: [19]
+      11: [16]
+  fenyo:
+    dates:
+      1: [12]

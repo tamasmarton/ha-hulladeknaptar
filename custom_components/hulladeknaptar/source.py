@@ -1,4 +1,4 @@
-"""The provider's files and our copy of them on the disk, shared by all the places."""
+"""VERTIKAL's files and our copy of them on the disk, shared by all the places."""
 
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 from homeassistant.util.hass_dict import HassKey
 
-from .const import DOMAIN, LOGGER, PAGE, URL
-from .schedule import InvalidFile, YearFile
+from .const import DOMAIN, LOGGER, OUT_BY, PAGE, URL, VERTIKAL_KINDS
+from .schedule import VERTIKAL, InvalidFile, Place, YearFile
 
 KEY: HassKey[Source] = HassKey(DOMAIN)
 # Places that refresh together share one check
@@ -26,13 +26,18 @@ SHARED = timedelta(minutes=1)
 class Source:
     """Checks the files and keeps the last good copy of each, so they stay usable when the provider's site is not."""
 
+    key = VERTIKAL
     name = "VERTIKAL Group"
-    page = PAGE
+    slug: str | None = None
+    kinds = tuple(VERTIKAL_KINDS)
+    online = True
+    rolling = False
+    first_day = None
 
-    def __init__(self, hass: HomeAssistant, key: str = f"{DOMAIN}.source") -> None:
+    def __init__(self, hass: HomeAssistant, store: str = f"{DOMAIN}.source") -> None:
         """Start without the copy; it is read at the first use."""
         self._hass = hass
-        self._store: Store[dict[str, Any]] = Store(hass, 1, key)
+        self._store: Store[dict[str, Any]] = Store(hass, 1, store)
         self._lock = asyncio.Lock()
         self._loaded = False
         self._saved: dict[str, dict[str, Any]] = {}  # year: the file and its validators
@@ -43,7 +48,7 @@ class Source:
         self.answered = True  # the site answered, even if not well
         self.refused = False  # there is a file, but not one we understand
 
-    async def async_check(self) -> None:
+    async def async_check(self, place: Place | None = None) -> None:
         """See if there is anything new. Never fails: `available` tells whether the site answered well."""
         async with self._lock:
             await self._load()
@@ -72,6 +77,27 @@ class Source:
             await self._store.async_save(
                 {"last_sync": self.last_sync.isoformat() if self.last_sync else None, "files": self._saved}
             )
+
+    async def async_prepare(self, town: str) -> str | None:
+        """Everything is read already."""
+        return None
+
+    def towns(self) -> dict[str, YearFile]:
+        """By the newest file: in December a town may be new in next year's, or only that one is there."""
+        newest = self.files[max(self.files)] if self.files else None
+        return dict.fromkeys(newest.towns, newest) if newest else {}
+
+    def years(self, place: Place) -> dict[int, YearFile]:
+        """Every file has every town."""
+        return self.files
+
+    def credit(self, place: Place) -> tuple[str, str]:
+        """Who publishes the days, and where."""
+        return self.name, PAGE
+
+    def out_by(self, place: Place) -> str:
+        """The same everywhere."""
+        return OUT_BY
 
     async def _load(self) -> None:
         if self._loaded:

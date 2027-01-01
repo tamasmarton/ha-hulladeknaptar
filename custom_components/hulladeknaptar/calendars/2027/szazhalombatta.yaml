@@ -1,0 +1,147 @@
+# Forrás: a Dunanett „2027. évi hulladéknaptár-Százhalombatta” című PDF-je (szakom.hu)
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A naptár nem írja, mikor viszik a január 1-jei (péntek) vegyest, ezért itt a rendes napján áll.
+town: Százhalombatta
+year: 2027
+provider: Dunanett Nonprofit Kft.
+page: http://szakom.hu
+out_by: "6:00"
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Lakótelep övezet
+        collections:
+          vegyes:
+            weekly: hétfő
+            dates:
+              1: [1, 6, 8, 13, 15, 20, 22, 27, 29]
+              2: [3, 5, 10, 12, 17, 19, 24, 26]
+              3: [3, 5, 10, 12, 17, 19, 24, 26, 31]
+              4: [2, 7, 9, 14, 16, 21, 23, 28, 30]
+              5: [5, 7, 12, 14, 19, 21, 26, 28]
+              6: [2, 4, 9, 11, 16, 18, 23, 25, 30]
+              7: [2, 7, 9, 14, 16, 21, 23, 28, 30]
+              8: [4, 6, 11, 13, 18, 20, 25, 27]
+              9: [1, 3, 8, 10, 15, 17, 22, 24, 29]
+              10: [1, 6, 8, 13, 15, 20, 22, 27, 29]
+              11: [3, 5, 10, 12, 17, 19, 24, 26]
+              12: [1, 3, 8, 10, 15, 17, 22, 24, 29, 31]
+      - name: Kertesházas övezet
+        collections:
+          vegyes:
+            weekly: kedd
+      - name: Kertesházas övezet, egyedi szerződéssel pénteken is
+        collections:
+          vegyes:
+            weekly: kedd
+            dates:
+              1: [1, 8, 15, 22, 29]
+              2: [5, 12, 19, 26]
+              3: [5, 12, 19, 26]
+              4: [2, 9, 16, 23, 30]
+              5: [7, 14, 21, 28]
+              6: [4, 11, 18, 25]
+              7: [2, 9, 16, 23, 30]
+              8: [6, 13, 20, 27]
+              9: [3, 10, 17, 24]
+              10: [1, 8, 15, 22, 29]
+              11: [5, 12, 19, 26]
+              12: [3, 10, 17, 24, 31]
+  - name: Szelektív és zöldhulladék
+    districts:
+      - name: Damjanich út–Benta patak közötti rész
+        collections:
+          szelektiv:
+            dates:
+              1: [14, 28]
+              2: [11, 25]
+              3: [11, 25]
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+              12: [2, 16, 30]
+          zold:
+            dates:
+              2: [8]
+              3: [1, 8, 15, 22, 29]
+              4: [5, 12, 19, 26]
+              5: [3, 10, 17, 24, 31]
+              6: [7, 14, 21, 28]
+              7: [5, 12, 19, 26]
+              8: [2, 9, 16, 23, 30]
+              9: [6, 13, 20, 27]
+              10: [4, 11, 18, 25]
+              11: [1, 8, 15, 22, 29]
+              12: [6]
+          fenyo:
+            dates:
+              1: [4, 11]
+      - name: Damjanich út–Csónakház közötti rész, Újtelep–Urbárium
+        collections:
+          szelektiv:
+            dates:
+              1: [7, 21]
+              2: [4, 18]
+              3: [4, 18]
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+              12: [9, 23]
+          zold:
+            dates:
+              2: [10]
+              3: [3, 10, 17, 24, 31]
+              4: [7, 14, 21, 28]
+              5: [5, 12, 19, 26]
+              6: [2, 9, 16, 23, 30]
+              7: [7, 14, 21, 28]
+              8: [4, 11, 18, 25]
+              9: [1, 8, 15, 22, 29]
+              10: [6, 13, 20, 27]
+              11: [3, 10, 17, 24]
+              12: [8]
+          fenyo:
+            dates:
+              1: [6, 13]
+      - name: Óváros
+        collections:
+          szelektiv:
+            dates:
+              1: [14, 28]
+              2: [11, 25]
+              3: [11, 25]
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+              12: [2, 16, 30]
+          zold:
+            dates:
+              2: [11]
+              3: [4, 11, 18, 25]
+              4: [1, 8, 15, 22, 29]
+              5: [6, 13, 20, 27]
+              6: [3, 10, 17, 24]
+              7: [1, 8, 15, 22, 29]
+              8: [5, 12, 19, 26]
+              9: [2, 9, 16, 23, 30]
+              10: [7, 14, 21, 28]
+              11: [4, 11, 18, 25]
+              12: [9]
+          fenyo:
+            dates:
+              1: [7, 14]

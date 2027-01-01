@@ -1,0 +1,264 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2146_Mogyor%C3%B3d_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Mogyoród
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+zonings:
+  - name: Vegyes, szelektív és zöldhulladék
+    districts:
+      - name: I. körzet (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [8, 22]
+              2: [5, 19]
+              3: [5, 19]
+              4: [2, 16, 30]
+              5: [14, 28]
+              6: [11, 25]
+              7: [9, 23]
+              8: [6, 20]
+              9: [3, 17]
+              10: [1, 15, 29]
+              11: [12, 26]
+              12: [10, 24]
+          zold:
+            dates:
+              4: [9, 23]
+              5: [7, 21]
+              6: [4, 18]
+              7: [2, 16, 30]
+              8: [13, 27]
+              9: [10, 24]
+              10: [8, 22]
+              11: [5, 19]
+          fenyo:
+            dates:
+              1: [15, 29]
+        streets:
+          - Arany János út
+          - Árpád Vezér út
+          - Csíkvölgyi út
+          - Dr. Pesthy Frigyes utca
+          - Erzsébet Királyné útja
+          - Fennsík utca
+          - Ferenc József utca
+          - Fóti út
+          - Gárdonyi Géza utca
+          - Grassalkovich utca
+          - Kert utca
+          - Kótyisi út
+          - Králl tanya
+          - Lévay tanya
+          - Ludovika utca
+          - M3 Déli lejáró
+          - M3 Északi lejáró
+          - Mandula utca
+          - Mátyás Király út
+          - Mikszáth Kálmán út
+          - Mogyoró utca
+          - Móra Ferenc utca
+          - Móricz Zsigmond utca
+          - Napraforgó utca
+          - Nyárfa utca
+          - Öregbükk utca
+          - Pataksor sor
+          - Sissi utca
+          - Sissy utca
+          - Sport köz
+          - Szent Jakab lakópark
+          - Szent Jakab út
+          - Vadász út
+          - Veresegyházi út
+          - Vörösmarty Mihály utca
+          - Zrínyi út
+      - name: II. körzet (kedd)
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [7, 21]
+              2: [4, 18]
+              3: [4, 18]
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+              12: [9, 23]
+          zold:
+            dates:
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+          fenyo:
+            dates:
+              1: [14, 28]
+        streets:
+          - Ady Endre utca
+          - Ág utca
+          - Akác köz
+          - Alkotmány út
+          - Benczúr Gyula utca
+          - Bocskai út
+          - Bolnoka utca
+          - Cserfa utca
+          - Derecske dűlő
+          - Diófa köz
+          - Erdő út
+          - Erdősor utca
+          - Erdőszél utca
+          - Feszty Árpád utca
+          - Glóbusz utca
+          - Gödöllői út
+          - Homoktövis utca
+          - Hrsz:1485/4 külterület
+          - Hrsz:3521 külterület
+          - Józan utca
+          - József Attila utca
+          - Kamillás utca
+          - Kerekerdő utca
+          - Kossuth Lajos utca
+          - Kossuth utca
+          - Közép utca
+          - Középső Homoki utca
+          - Lake Forest Villapark Erdősor utca
+          - Lilaakác köz
+          - Lotz Károly utca
+          - Lucernás út
+          - Munkácsy Mihály út
+          - Munkácsy út
+          - Orgona utca
+          - Őzgida utca
+          - Őzjáték utca
+          - Petőfi Sándor út
+          - Radnóti Miklós köz
+          - Radnóti út
+          - Somogyi Béla utca
+          - Sörfőző utca
+          - Szadai út
+          - Szántó utca
+          - Széchenyi utca
+          - Székely Bertalan utca
+          - Szilas út
+          - Szőlő út
+          - Táncsics Mihály út
+          - Táncsics út
+          - Tavasz utca
+          - Tölgyes utca
+          - Vasút utca
+      - name: III. körzet (szerda)
+        collections:
+          vegyes:
+            weekly: szerda
+          szelektiv:
+            dates:
+              1: [7, 21]
+              2: [4, 18]
+              3: [4, 18]
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+              12: [9, 23]
+          zold:
+            dates:
+              4: [8, 22]
+              5: [6, 20]
+              6: [3, 17]
+              7: [1, 15, 29]
+              8: [12, 26]
+              9: [9, 23]
+              10: [7, 21]
+              11: [4, 18]
+          fenyo:
+            dates:
+              1: [14, 28]
+        streets:
+          - Akácos utca
+          - Bajcsy-Zsilinszky köz
+          - Béke út
+          - Berekakácos utca
+          - Berektető út
+          - Borsó út
+          - Borvirág út
+          - Búzavirág utca
+          - Cseresznyés utca
+          - Dombóvári utca
+          - Dózsa György út
+          - Emelkedő utca
+          - Eper utca
+          - Erdőalja köz
+          - Fácános utca
+          - Galamb utca
+          - Gyöngyvirág utca
+          - Hangulat út
+          - Határ út
+          - Hrsz:214/2 külterület
+          - Hrsz:278/21 külterület
+          - Hrsz:285/132 külterület
+          - Hrsz:3329 külterület
+          - Hungaroring út
+          - Ibolya utca
+          - Ipar utca
+          - Ipari utca
+          - Iskola út
+          - Ivó utca
+          - Jégvirág út
+          - Jókai Mór utca
+          - Kakukkhegy utca
+          - Kerektó utca
+          - Kikelet utca
+          - Kikerics utca
+          - Kiss Ernő út
+          - Körte utca
+          - Körtefa utca
+          - Kútvölgyi út
+          - Lejtő utca
+          - Meggyes utca
+          - Mély út
+          - Mérleg út
+          - Nagyhomoki út
+          - Nefelejcs utca
+          - Nyúl utca
+          - Őzike köz
+          - Pacsirta utca
+          - Panoráma utca
+          - Pincesor út
+          - Rákóczi Ferenc út
+          - Rézsü út
+          - Rézsű utca
+          - Ródi utca
+          - Rövid utca
+          - Rózsa köz
+          - Sarló út
+          - Somlói út
+          - Somlyóhegyi utca
+          - Szabadság út
+          - Szánkó út
+          - Szilvás utca
+          - Sztráda sor
+          - Temető út
+          - Templom út
+          - Vadvirág utca
+          - Virág utca
+          - Vízipark út
+          - Vizipark utca
+          - Víztorony utca
+          - Zsák utca

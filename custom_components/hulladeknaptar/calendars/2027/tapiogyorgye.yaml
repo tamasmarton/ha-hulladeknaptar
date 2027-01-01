@@ -1,0 +1,113 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/Szelektiv-hulladekok-gyujtesenek-utemezese-2027-tapiogyorgye.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Tápiógyörgye
+year: 2027
+provider: NHSZ Szolnok
+page: https://nhszszolnok.hu
+collections:
+  szelektiv:
+    dates:
+      1: [8, 22]
+      2: [5, 19]
+      3: [5, 19]
+      4: [2, 16, 30]
+      5: [14, 28]
+      6: [11, 25]
+      7: [9, 23]
+      8: [6, 20]
+      9: [3, 17]
+      10: [1, 15, 29]
+      11: [12, 26]
+      12: [10, 24]
+  zold:
+    dates:
+      4: [20]
+      5: [18]
+      6: [15]
+      7: [13]
+      8: [10]
+      9: [7]
+      10: [5]
+      11: [2, 30]
+  fenyo:
+    dates:
+      1: [12, 26]
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Kedd
+        collections:
+          vegyes:
+            weekly: kedd
+        streets:
+          - Ady Endre utca
+          - Arany János utca
+          - Árpád utca
+          - Attila utca
+          - Bartók Béla utca
+          - Béke utca
+          - Béla utca
+          - Bercsényi utca
+          - Budai Nagy Antal utca
+          - Csárda út
+          - Csillag utca
+          - Csokonai utca
+          - Deák Ferenc utca
+          - Dózsa György utca
+          - Hajnal utca
+          - Hold utca
+          - Kandel Henrik utca
+          - Kossuth Lajos utca
+          - Kürt utca
+          - Mária utca
+          - Nap utca
+          - Pataki János utca
+          - Petőfi utca
+          - Rákóczi Ferenc utca
+          - Síp utca
+          - Szent István tér
+          - Szentháromság tér
+          - Szív utca
+          - Szőlő utca
+          - Tabán utca
+          - Táncsics Mihály utca
+          - Temető utca
+          - Vörösmarty Mihály utca
+      - name: Csütörtök
+        collections:
+          vegyes:
+            weekly: csütörtök
+        streets:
+          - Átjáró utca
+          - Batthyány utca
+          - Bem utca
+          - Blaha Lujza utca
+          - Damjanich utca
+          - Eötvös utca
+          - Gagarin utca
+          - Gesztenyesor utca
+          - Jókai utca
+          - József Attila utca
+          - Katona József utca
+          - Kisfaludy utca
+          - Kodály Zoltán utca
+          - Kölcsey Ferenc utca
+          - Koltói Anna utca
+          - Kovács József utca
+          - Lehel utca
+          - Martinovics tér
+          - Mikszáth Kálmán utca
+          - Mónus Illés utca
+          - Móricz Zsigmond utca
+          - Rét utca
+          - Somogyi Béla utca
+          - Sport utca
+          - Szilvási út
+          - Szövetség utca
+          - Tó utca
+          - Toldy Ferenc utca
+          - Tövis utca
+          - Vasút utca
+          - Vasvári Pál utca
+          - Wesselényi utca
+          - Zrínyi Miklós utca

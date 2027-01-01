@@ -2,23 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "Szolgáltató",
-        "description": "Ki szállítja el nálatok a hulladékot?",
-        "menu_options": {
-          "vertikal": "VERTIKAL Group",
-          "szelektiv": "Szelektív Nonprofit Kft."
-        }
-      },
-      "szelektiv": {
         "title": "Település",
-        "description": "A Szelektív Nonprofit Kft. [települései]({page}) közül választhatsz.",
-        "data": {
-          "town": "Település"
-        }
-      },
-      "vertikal": {
-        "title": "Település",
-        "description": "A VERTIKAL Group [hulladéknaptárában]({page}) szereplő települések közül választhatsz.",
+        "description": "Választhatsz a [VERTIKAL Group]({page}) és a [Szelektív Nonprofit Kft.]({szelektiv}) települései, a közösség által hozzáadottak, valamint Budaörs közül.",
         "data": {
           "town": "Település"
         }
@@ -30,16 +15,23 @@
           "street": "Utca"
         }
       },
+      "street_or_district": {
+        "title": "Utca",
+        "description": "{town} több körzetből áll. Ha az utcád nincs a listában, hagyd üresen: akkor a körzetet választhatod ki.",
+        "data": {
+          "street": "Utca"
+        }
+      },
       "district": {
         "title": "Körzet",
-        "description": "{street} több körzethez tartozik. Melyik a tiéd?",
+        "description": "**{about}**\n\nItt több körzet is szóba jön. Melyik a tiéd?",
         "data": {
           "district": "Körzet"
         }
       },
       "reminders": {
         "title": "Emlékeztetők",
-        "description": "A kukának a szállítás napján reggel 5:00-ig kint kell lennie.",
+        "description": "A kukának a szállítás napján reggel {out_by}-ig kint kell lennie.",
         "data": {
           "evening": "Emlékeztető előző este",
           "evening_time": "Esti időpont",
@@ -53,13 +45,13 @@
       }
     },
     "abort": {
-      "already_configured": "Ez a hely már be van állítva.",
-      "cannot_connect": "A hulladéknaptár most nem tölthető le. Próbáld újra később."
+      "already_configured": "Ez a hely már be van állítva."
     },
     "error": {
       "not_in_list": "Válassz a listából.",
+      "unavailable": "Most nem érhető el: {missing}. Ezért települések hiányozhatnak a listából. Ha a tiéd nincs köztük, próbáld újra később.",
+      "cannot_connect": "A hulladéknaptár most nem tölthető le. Próbáld újra később.",
       "no_calendar": "Ennek a településnek nincs fent az idei vagy a jövő évi naptára a szolgáltató oldalán.",
-      "not_reachable": "A település naptára most nem tölthető le. Próbáld újra később.",
       "not_understood": "Ennek a településnek a naptárát nem tudom biztosan kiolvasni, például mert több körzete van."
     }
   },
@@ -75,7 +67,7 @@
       },
       "reminders": {
         "title": "Emlékeztetők",
-        "description": "A kukának a szállítás napján reggel 5:00-ig kint kell lennie.",
+        "description": "A kukának a szállítás napján reggel {out_by}-ig kint kell lennie.",
         "data": {
           "evening": "Emlékeztető előző este",
           "evening_time": "Esti időpont",
@@ -143,6 +135,15 @@
       "szelektiv": {
         "name": "Szelektív"
       },
+      "papir": {
+        "name": "Papír"
+      },
+      "muanyag": {
+        "name": "Műanyag"
+      },
+      "uveg": {
+        "name": "Üveg"
+      },
       "zold": {
         "name": "Zöldhulladék"
       },
@@ -161,6 +162,10 @@
     "place_not_found": {
       "title": "{place} nincs benne az új hulladéknaptárban",
       "description": "A szolgáltató naptárában nem található: {place}. Lehet, hogy átnevezték, vagy új körzetbe került. Nézd meg [a naptárat]({page}), majd töröld az integrációból ezt a helyet, és add hozzá újra. Addig a már ismert napok maradnak érvényben."
+    },
+    "runs_out": {
+      "title": "{place}: elfogynak az ismert szállítási napok",
+      "description": "A következő évi naptár még nincs meg a közös gyűjteményben. Az integráció magától keresi, és amint bekerül, letölti; neked nem kell semmit tenned. Ha a szolgáltató [oldalán]({page}) már kint van, te is beküldheted: a leírás a projekt oldalán van."
     }
   }
 }

@@ -1,0 +1,37 @@
+# Forrás: https://nhsztatabanya.hu/feltoltesek/2027%20hulladeknaptarak/2074_Perb%C3%A1l_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Perbál
+year: 2027
+provider: NHSZ Tatabánya
+page: https://nhsztatabanya.hu
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [13]
+      2: [10]
+      3: [10]
+      4: [14]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15]
+      10: [13, 27]
+      11: [10]
+      12: [8]
+  zold:
+    dates:
+      3: [9]
+      4: [13]
+      5: [11]
+      6: [8]
+      7: [13]
+      8: [10]
+      9: [14]
+      10: [12]
+      11: [9]
+  fenyo:
+    dates:
+      1: [11, 25]

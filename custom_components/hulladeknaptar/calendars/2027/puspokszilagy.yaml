@@ -1,0 +1,36 @@
+# Forrás: https://szelektivkft.hu/megtekintes/965
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Püspökszilágy
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [5]
+      2: [2]
+      3: [2]
+      4: [6]
+      5: [4]
+      6: [1]
+      7: [6]
+      8: [3]
+      9: [7]
+      10: [5]
+      11: [2]
+      12: [7]
+  zold:
+    dates:
+      4: [20]
+      5: [18]
+      6: [15]
+      7: [20]
+      8: [17]
+      9: [21]
+      10: [19]
+      11: [16]
+  fenyo:
+    dates:
+      1: [19, 26]

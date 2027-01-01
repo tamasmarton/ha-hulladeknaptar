@@ -1,0 +1,36 @@
+# Forrás: https://www.dtkh.hu/dl/city/2751/2375_Tat%C3%A1rszentgy%C3%B6rgy_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Tatárszentgyörgy
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [6]
+      2: [3]
+      3: [3, 31]
+      4: [28]
+      5: [26]
+      6: [23]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [13]
+      11: [10]
+      12: [8]
+  zold:
+    dates:
+      3: [17]
+      4: [14]
+      5: [12]
+      6: [9]
+      7: [7]
+      8: [4]
+      9: [1, 29]
+      10: [27]
+      11: [24]
+  fenyo:
+    dates:
+      1: [6, 20]

@@ -1,0 +1,37 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2025_Visegr%C3%A1d_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Visegrád
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [15, 29]
+      2: [12, 26]
+      3: [12, 26]
+      4: [9, 23]
+      5: [7, 21]
+      6: [4, 18]
+      7: [2, 16, 30]
+      8: [13, 27]
+      9: [10, 24]
+      10: [8, 22]
+      11: [5, 19]
+      12: [3, 17, 31]
+  zold:
+    dates:
+      4: [2]
+      5: [7]
+      6: [4]
+      7: [2]
+      8: [6]
+      9: [3]
+      10: [1]
+      11: [5]
+      12: [3]
+  fenyo:
+    dates:
+      1: [8, 29]

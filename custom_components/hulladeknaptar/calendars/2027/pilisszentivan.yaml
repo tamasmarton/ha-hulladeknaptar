@@ -1,0 +1,38 @@
+# Forrás: https://pilisszentivan.hu/common/uploads/article/hulladeknaptar-2027-923f205e99.png
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A forrás kép, ezért kézzel készült.
+town: Pilisszentiván
+year: 2027
+provider: Collect Viridis
+page: https://collectviridis.hu
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [13, 27]
+      2: [10, 24]
+      3: [10, 24]
+      4: [7, 21]
+      5: [5, 19]
+      6: [2, 16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [8, 22]
+      10: [6, 20]
+      11: [3, 17]
+      12: [1, 15, 29]
+  zold:
+    dates:
+      3: [17]
+      4: [14]
+      5: [12]
+      6: [9]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [13]
+      11: [10]
+  fenyo:
+    dates:
+      1: [6, 20]

@@ -12,7 +12,7 @@ from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from homeassistant.util import dt as dt_util
 
-from .const import DOMAIN, KINDS
+from .const import DOMAIN
 from .coordinator import HulladekConfigEntry
 from .entity import HulladekEntity
 from .schedule import next_of_kind
@@ -25,8 +25,10 @@ async def async_setup_entry(
 ) -> None:
     """Add the sensors."""
     coordinator = entry.runtime_data
-    kinds = [KindSensor(coordinator, kind) for kind in KINDS]
-    async_add_entities([NextSensor(coordinator, "next"), *kinds, SyncSensor(coordinator, "last_sync")])
+    kinds = [KindSensor(coordinator, kind) for kind in coordinator.data]
+    async_add_entities([NextSensor(coordinator, "next"), *kinds])
+    if coordinator.source.online:
+        async_add_entities([SyncSensor(coordinator, "last_sync")])
     # Only for those who upload their bills
     if coordinator.bills:
         async_add_entities([BillSensor(coordinator, "bill")])
@@ -49,11 +51,12 @@ class NextSensor(HulladekEntity, SensorEntity):
     def extra_state_attributes(self) -> dict[str, Any]:
         """What is taken, in how many days, and the next day of each kind."""
         today, pickup = dt_util.now().date(), self.coordinator.next_pickup
-        dates = {kind: next_of_kind(self.coordinator.data, kind, today) for kind in KINDS}
+        dates = {kind: next_of_kind(self.coordinator.data, kind, today) for kind in self.coordinator.data}
         return {
             "days_left": (pickup.day - today).days if pickup else None,
             "kinds": pickup.kinds if pickup else [],
             "dates": {kind: day.isoformat() for kind, day in dates.items() if day},
+            "out_by": self.coordinator.source.out_by(self.coordinator.place),
             "source_available": self.coordinator.source.available,
             "last_sync": self.coordinator.source.last_sync,
         }

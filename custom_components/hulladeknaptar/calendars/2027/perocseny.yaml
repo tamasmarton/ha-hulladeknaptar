@@ -1,0 +1,36 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/hulladeknaptar-2027-perocseny.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Perőcsény
+year: 2027
+provider: NHSZ Zounok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [6]
+      2: [3]
+      3: [3, 31]
+      4: [28]
+      5: [26]
+      6: [23]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [13]
+      11: [10]
+      12: [8]
+  zold:
+    dates:
+      4: [13]
+      5: [11]
+      6: [8]
+      7: [6]
+      8: [3, 31]
+      9: [28]
+      10: [26]
+      11: [23]
+  fenyo:
+    dates:
+      1: [19]

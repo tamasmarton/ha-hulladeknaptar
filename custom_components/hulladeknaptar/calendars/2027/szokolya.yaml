@@ -1,0 +1,36 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/hulladeknaptar-2027-szokolya.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Szokolya
+year: 2027
+provider: NHSZ Zounok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [2, 15]
+      2: [12]
+      3: [12]
+      4: [9]
+      5: [7]
+      6: [4]
+      7: [2, 30]
+      8: [27]
+      9: [24]
+      10: [22]
+      11: [19]
+      12: [17]
+  zold:
+    dates:
+      4: [8]
+      5: [6]
+      6: [3]
+      7: [1, 29]
+      8: [26]
+      9: [23]
+      10: [21]
+      11: [18]
+  fenyo:
+    dates:
+      1: [14]

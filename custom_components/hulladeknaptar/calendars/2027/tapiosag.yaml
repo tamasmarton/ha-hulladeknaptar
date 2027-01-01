@@ -1,0 +1,39 @@
+# Forrás: https://www.dtkh.hu/dl/city/2146/2253_T%C3%A1pi%C3%B3s%C3%A1g_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Tápióság
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [13, 27]
+      2: [10, 24]
+      3: [10, 24]
+      4: [7, 21]
+      5: [5, 19]
+      6: [2, 16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [8, 22]
+      10: [6, 20]
+      11: [3, 17]
+      12: [1, 15, 29]
+  zold:
+    dates:
+      1: [6]
+      2: [3]
+      3: [3, 31]
+      4: [28]
+      5: [26]
+      6: [23]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [13]
+      11: [10]
+      12: [8]
+  fenyo:
+    dates:
+      1: [6, 26]

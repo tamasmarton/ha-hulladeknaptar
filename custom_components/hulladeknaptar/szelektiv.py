@@ -15,25 +15,24 @@ from io import BytesIO
 import re
 from typing import Any
 
-from aiohttp import ClientTimeout
+from aiohttp import ClientError, ClientTimeout
 from yarl import URL
 
-from homeassistant.core import HomeAssistant, callback
+from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.util import dt as dt_util
-from homeassistant.util.hass_dict import HassKey
 
-from .const import DOMAIN, SZELEKTIV_LIST, SZELEKTIV_TOWN
-from .schedule import InvalidFile, YearFile
+from .const import DOMAIN, LOGGER, PROVIDER_SZELEKTIV, SZELEKTIV_LIST, SZELEKTIV_TOWN
+from .schedule import InvalidFile, Place, YearFile
 from .source import Source
 
-KEY: HassKey[dict[str, SzelektivSource]] = HassKey(f"{DOMAIN}.szelektiv")
 TIMEOUT = ClientTimeout(total=60)
 MAX_BYTES = 10 * 1024 * 1024
 MAX_PAGES = 10
 # The PDF has no validators, so the same address is downloaded again only this often
 KEEP = timedelta(days=7)
 KEEP_REFUSED = timedelta(days=1)
+NOT_READ = YearFile({"year": 0, "towns": [], "sch": []}, 0)
 
 MONTHS = [
     "január",
@@ -226,7 +225,7 @@ def parse_calendars(page: str) -> dict[int, list[str]]:
 
 async def async_get_towns(hass: HomeAssistant) -> dict[str, str]:
     """Download the list of the towns."""
-    async with async_get_clientsession(hass).get(SZELEKTIV_LIST, timeout=TIMEOUT) as response:
+    async with async_get_clientsession(hass).get(SZELEKTIV_LIST, timeout=ClientTimeout(total=30)) as response:
         response.raise_for_status()
         towns = parse_towns(await response.text())
     if not towns:
@@ -235,22 +234,62 @@ async def async_get_towns(hass: HomeAssistant) -> dict[str, str]:
 
 
 class SzelektivSource(Source):
-    """The calendars of one town."""
+    """The list of the towns for the setup, then the calendars of one town. Not shared: a town can only be added once."""
 
+    key = PROVIDER_SZELEKTIV
     name = "Szelektív Nonprofit Kft."
 
-    def __init__(self, hass: HomeAssistant, town: str, slug: str) -> None:
-        """Start without the copy; it is read at the first use."""
-        super().__init__(hass, f"{DOMAIN}.szelektiv.{slug}")
-        self.town = town
-        self.page = SZELEKTIV_TOWN.format(slug=slug)
+    def __init__(self, hass: HomeAssistant) -> None:
+        """Start without a town."""
+        super().__init__(hass)
+        self._slugs: dict[str, str] = {}
+        self._town = ""
         self._refused: dict[str, tuple[datetime, str]] = {}
+
+    def _open(self, town: str, slug: str) -> None:
+        """Turn to this town: each has its own copy on the disk."""
+        if slug != self.slug:
+            super().__init__(self._hass, f"{DOMAIN}.szelektiv.{slug}")
+            self._town, self.slug = town, slug
+
+    async def async_check(self, place: Place | None = None) -> None:
+        """Without a place, get the list of the towns."""
+        if place:
+            self._open(place.town, place.slug or "")
+            await super().async_check(place)
+            return
+        try:
+            self._slugs = await async_get_towns(self._hass)
+        except (ClientError, TimeoutError, ValueError, InvalidFile) as err:
+            LOGGER.warning("The towns of %s are not available: %s", self.name, str(err) or type(err).__name__)
+
+    async def async_prepare(self, town: str) -> str | None:
+        """The calendar is only known now: there may be none, or one that cannot be read."""
+        self._open(town, self._slugs[town])
+        await super().async_check()
+        if self.files:
+            return None
+        await self.async_remove()
+        return "not_understood" if self.refused else "no_calendar" if self.answered else "cannot_connect"
+
+    async def async_forget(self, place: Place) -> None:
+        """Delete the copy of a place."""
+        self._open(place.town, place.slug or "")
+        await self.async_remove()
+
+    def towns(self) -> dict[str, YearFile]:
+        """All the towns on the list; only the prepared one has its calendar."""
+        return dict.fromkeys(self._slugs, self.files[max(self.files)] if self.files else NOT_READ)
+
+    def credit(self, place: Place) -> tuple[str, str]:
+        """Who publishes the days, and where."""
+        return self.name, SZELEKTIV_TOWN.format(slug=place.slug)
 
     async def _check_year(self, year: int) -> bool:
         """Get the PDF if its address changed, or if our copy is a week old. False when there is none and never was."""
         saved = self._saved.get(str(year))
         session = async_get_clientsession(self._hass)
-        async with session.get(self.page, timeout=TIMEOUT) as response:
+        async with session.get(SZELEKTIV_TOWN.format(slug=self.slug), timeout=TIMEOUT) as response:
             response.raise_for_status()
             urls = parse_calendars(await response.text()).get(year, [])
         if not urls and not saved:
@@ -268,25 +307,10 @@ class SzelektivSource(Source):
                 raise InvalidFile("the file is too big")
             content = await response.read()
         try:
-            data = await self._hass.async_add_executor_job(lambda: parse(read_pdf(content), self.town, year))
+            data = await self._hass.async_add_executor_job(lambda: parse(read_pdf(content), self._town, year))
             file = YearFile(data, year)
         except InvalidFile as err:
             self._refused[url] = (now, str(err))
             raise
         self._keep(year, file, {"url": url, "downloaded": now.isoformat(), "data": data})
         return True
-
-
-@callback
-def async_get_szelektiv_source(hass: HomeAssistant, town: str, slug: str) -> SzelektivSource:
-    """The one source of this town."""
-    sources = hass.data.setdefault(KEY, {})
-    if slug not in sources:
-        sources[slug] = SzelektivSource(hass, town, slug)
-    return sources[slug]
-
-
-async def async_remove_szelektiv_source(hass: HomeAssistant, town: str, slug: str) -> None:
-    """Forget a town and delete its copy."""
-    await async_get_szelektiv_source(hass, town, slug).async_remove()
-    hass.data[KEY].pop(slug)

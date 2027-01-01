@@ -1,0 +1,38 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2015_Szigetmonostor_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Szigetmonostor
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [21]
+      2: [18]
+      3: [18]
+      4: [15]
+      5: [20]
+      6: [17]
+      7: [15]
+      8: [19]
+      9: [16]
+      10: [21]
+      11: [18]
+      12: [16]
+  zold:
+    dates:
+      4: [9, 23]
+      5: [7, 21]
+      6: [4, 18]
+      7: [2, 16, 30]
+      8: [13, 27]
+      9: [10, 24]
+      10: [8, 22]
+      11: [5, 19]
+      12: [3]
+  fenyo:
+    dates:
+      1: [29]
+      2: [26]

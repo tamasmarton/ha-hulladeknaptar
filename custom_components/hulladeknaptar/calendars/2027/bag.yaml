@@ -1,0 +1,39 @@
+# Forrás: https://szelektivkft.hu/megtekintes/976
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Bag
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: csütörtök
+  szelektiv:
+    dates:
+      1: [15]
+      2: [19]
+      3: [19]
+      4: [16]
+      5: [14]
+      6: [18]
+      7: [16]
+      8: [13]
+      9: [17]
+      10: [15]
+      11: [19]
+      12: [17]
+  zold:
+    dates:
+      3: [13]
+      4: [10]
+      5: [15]
+      6: [12]
+      7: [10]
+      8: [14]
+      9: [11]
+      10: [9]
+      11: [13]
+      12: [11]
+  fenyo:
+    dates:
+      1: [19]
+      2: [2]

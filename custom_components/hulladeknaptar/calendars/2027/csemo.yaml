@@ -1,0 +1,39 @@
+# Forrás: https://www.dtkh.hu/dl/city/2759/2713_Csem%C5%91_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Csemő
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [13, 27]
+      2: [10, 24]
+      3: [10, 24]
+      4: [7, 21]
+      5: [5, 19]
+      6: [2, 16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [8, 22]
+      10: [6, 20]
+      11: [3, 17]
+      12: [1, 15, 29]
+  zold:
+    dates:
+      1: [5, 19]
+      2: [2]
+      3: [2, 30]
+      4: [27]
+      5: [25]
+      6: [22]
+      7: [20]
+      8: [17]
+      9: [14]
+      10: [12]
+      11: [9]
+      12: [7]
+  fenyo:
+    dates:
+      1: [5, 19]

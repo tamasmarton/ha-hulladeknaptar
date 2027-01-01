@@ -1,4 +1,4 @@
-"""Waste collection days of the towns served by VERTIKAL Group and Szelektív Nonprofit Kft. (MOHU), with reminders and a card."""
+"""Waste collection days of Hungarian towns, with reminders and a card."""
 
 from __future__ import annotations
 
@@ -14,11 +14,13 @@ from homeassistant.helpers.event import async_track_time_change
 from homeassistant.helpers.typing import ConfigType
 from homeassistant.loader import async_get_integration
 
-from .const import CONF_PROVIDER, CONF_SLUG, CONF_TOWN, DOMAIN, PROVIDER_SZELEKTIV
+from .const import DOMAIN, PROVIDER_SZELEKTIV
 from .coordinator import HulladekConfigEntry, HulladekCoordinator, bill_store, store
+from .local import LOCAL, async_get_local
 from .reminder import async_setup_reminders
+from .schedule import VERTIKAL, Place
 from .source import KEY, async_get_source
-from .szelektiv import async_remove_szelektiv_source
+from .szelektiv import SzelektivSource
 
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 PLATFORMS = [Platform.CALENDAR, Platform.SENSOR]
@@ -57,9 +59,14 @@ async def async_remove_entry(hass: HomeAssistant, entry: HulladekConfigEntry) ->
     """Remove what is left of a place."""
     await store(hass, entry.entry_id).async_remove()
     await bill_store(hass, entry.entry_id).async_remove()
-    if entry.data.get(CONF_PROVIDER) == PROVIDER_SZELEKTIV:
-        await async_remove_szelektiv_source(hass, entry.data[CONF_TOWN], entry.data[CONF_SLUG])
-    elif all(e.data.get(CONF_PROVIDER) == PROVIDER_SZELEKTIV for e in hass.config_entries.async_entries(DOMAIN)):
+    place = Place.from_data(entry.data)
+    others = [Place.from_data(other.data) for other in hass.config_entries.async_entries(DOMAIN)]
+    if all(other.source != VERTIKAL for other in others):
         await async_get_source(hass).async_remove()
         hass.data.pop(KEY)
-    ir.async_delete_issue(hass, DOMAIN, f"place_not_found_{entry.entry_id}")
+    if place.source == LOCAL and all((other.source, other.town) != (LOCAL, place.town) for other in others):
+        await async_get_local(hass).async_forget(place.town)
+    if place.source == PROVIDER_SZELEKTIV:
+        await SzelektivSource(hass).async_forget(place)
+    for issue in ("place_not_found", "runs_out"):
+        ir.async_delete_issue(hass, DOMAIN, f"{issue}_{entry.entry_id}")

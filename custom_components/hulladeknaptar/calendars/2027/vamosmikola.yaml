@@ -1,0 +1,36 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/hulladeknaptar-2027-vamosmikola.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Vámosmikola
+year: 2027
+provider: NHSZ Zounok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [5]
+      2: [2]
+      3: [2, 30]
+      4: [27]
+      5: [25]
+      6: [22]
+      7: [20]
+      8: [17]
+      9: [14]
+      10: [12]
+      11: [9]
+      12: [7]
+  zold:
+    dates:
+      4: [8]
+      5: [6]
+      6: [3]
+      7: [1, 29]
+      8: [26]
+      9: [23]
+      10: [21]
+      11: [18]
+  fenyo:
+    dates:
+      1: [14]

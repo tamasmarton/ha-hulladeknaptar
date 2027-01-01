@@ -10,5 +10,5 @@
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/tamasmarton/ha-hulladeknaptar/issues",
   "requirements": ["pypdf==7.4.2"],
-  "version": "0.3.0"
+  "version": "0.4.0"
 }

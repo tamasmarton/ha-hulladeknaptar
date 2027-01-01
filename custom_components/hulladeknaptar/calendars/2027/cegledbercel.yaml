@@ -1,0 +1,39 @@
+# Forrás: https://www.dtkh.hu/dl/city/2765/2737_Cegl%C3%A9dbercel_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Ceglédbercel
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [7, 21]
+      2: [4, 18]
+      3: [4, 18]
+      4: [1, 15, 29]
+      5: [13, 27]
+      6: [10, 24]
+      7: [8, 22]
+      8: [5, 19]
+      9: [2, 16, 30]
+      10: [14, 28]
+      11: [11, 25]
+      12: [9, 23]
+  zold:
+    dates:
+      1: [14]
+      2: [11]
+      3: [11]
+      4: [8]
+      5: [6]
+      6: [3]
+      7: [1, 29]
+      8: [26]
+      9: [23]
+      10: [21]
+      11: [18]
+      12: [16]
+  fenyo:
+    dates:
+      1: [14, 28]

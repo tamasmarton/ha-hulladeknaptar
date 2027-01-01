@@ -1,0 +1,38 @@
+# Forrás: https://www.dtkh.hu/dl/city/2738/2338_%C3%81porka_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Áporka
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [7, 21]
+      2: [4, 18]
+      3: [4, 18]
+      4: [1, 15, 29]
+      5: [13, 27]
+      6: [10, 24]
+      7: [8, 22]
+      8: [5, 19]
+      9: [2, 16, 30]
+      10: [14, 28]
+      11: [11, 25]
+      12: [9, 23]
+  zold:
+    dates:
+      2: [16]
+      3: [16]
+      4: [13]
+      5: [11]
+      6: [8]
+      7: [6]
+      8: [3, 31]
+      9: [28]
+      10: [26]
+      11: [23]
+      12: [21]
+  fenyo:
+    dates:
+      1: [12, 26]

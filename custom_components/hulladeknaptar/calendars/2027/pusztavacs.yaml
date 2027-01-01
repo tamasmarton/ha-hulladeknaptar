@@ -1,0 +1,36 @@
+# Forrás: https://www.dtkh.hu/dl/city/2754/2378_Pusztavacs_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Pusztavacs
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [6]
+      2: [3]
+      3: [3, 31]
+      4: [28]
+      5: [26]
+      6: [23]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [13]
+      11: [10]
+      12: [8]
+  zold:
+    dates:
+      3: [10]
+      4: [7]
+      5: [5]
+      6: [2, 30]
+      7: [28]
+      8: [25]
+      9: [22]
+      10: [20]
+      11: [17]
+  fenyo:
+    dates:
+      1: [13, 27]

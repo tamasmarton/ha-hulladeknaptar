@@ -1,0 +1,38 @@
+# Forrás: https://www.dtkh.hu/dl/city/2717/2213_Monorierd%C5%91_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Monorierdő
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [6, 20]
+      2: [3, 17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [10, 24]
+      12: [8, 22]
+  zold:
+    dates:
+      2: [4]
+      3: [4]
+      4: [1, 29]
+      5: [27]
+      6: [24]
+      7: [22]
+      8: [19]
+      9: [16]
+      10: [14]
+      11: [11]
+      12: [9]
+  fenyo:
+    dates:
+      1: [7, 11]

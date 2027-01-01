@@ -1,11 +1,12 @@
-"""Setup in the UI: the town, then the street and the district where they matter; the reminders are options."""
+"""Setup in the UI: the town, then the street and the districts where they matter; the reminders are options."""
 
 from __future__ import annotations
 
+import asyncio
+from collections.abc import Collection, Mapping
+from datetime import datetime, timedelta
 from typing import Any
-import unicodedata
 
-from aiohttp import ClientError
 import voluptuous as vol
 
 from homeassistant.components.file_upload import process_uploaded_file
@@ -25,6 +26,7 @@ from homeassistant.helpers.selector import (
 )
 
 from .bill import Bill, BillError, add_bill, read_pdf
+from .calendar_file import sort_key
 from .const import (
     CONF_BILL,
     CONF_BILLS,
@@ -33,21 +35,17 @@ from .const import (
     CONF_EVENING_TIME,
     CONF_MORNING,
     CONF_MORNING_TIME,
-    CONF_PROVIDER,
-    CONF_SLUG,
     CONF_STREET,
     CONF_TARGETS,
     CONF_TOWN,
     DEFAULT_OPTIONS,
     DOMAIN,
     PAGE,
-    PROVIDER_SZELEKTIV,
     SZELEKTIV_LIST,
 )
 from .coordinator import async_load_bills, async_save_bills
-from .schedule import InvalidFile, Place, YearFile
-from .source import async_get_source
-from .szelektiv import async_get_szelektiv_source, async_get_towns, async_remove_szelektiv_source
+from .providers import SOURCES, CalendarSource, async_get
+from .schedule import Place, Question, YearCalendar
 
 REMINDERS = vol.Schema(
     {
@@ -60,22 +58,23 @@ REMINDERS = vol.Schema(
 )
 
 
-def _choice(field: str, options: list[str]) -> vol.Schema:
+def _before(out_by: str) -> str:
+    """The time of the morning reminder to offer: a quarter of an hour before the bins have to be out."""
+    return (datetime.strptime(out_by, "%H:%M") - timedelta(minutes=15)).strftime("%H:%M:%S")
+
+
+def _choice(field: str, options: Collection[str], labels: Mapping[str, str] | None = None) -> vol.Schema:
     """A short list or a search field.
 
     Not required for the form, because the frontend would choose the first one by itself, and the search field takes any
     text: the steps check the answer.
     """
+    shown = [SelectOptionDict(value=option, label=(labels or {}).get(option, option)) for option in options]
     if len(options) < 5:
-        config = SelectSelectorConfig(options=options, mode=SelectSelectorMode.LIST)
+        config = SelectSelectorConfig(options=shown, mode=SelectSelectorMode.LIST)
     else:
-        config = SelectSelectorConfig(options=options, mode=SelectSelectorMode.DROPDOWN, custom_value=True)
+        config = SelectSelectorConfig(options=shown, mode=SelectSelectorMode.DROPDOWN, custom_value=True)
     return vol.Schema({vol.Optional(field): SelectSelector(config)})
-
-
-def _alphabetic(name: str) -> str:
-    """Near enough to the Hungarian order: Á is with A."""
-    return "".join(c for c in unicodedata.normalize("NFD", name.casefold()) if not unicodedata.combining(c))
 
 
 class HulladekConfigFlow(ConfigFlow, domain=DOMAIN):
@@ -85,12 +84,14 @@ class HulladekConfigFlow(ConfigFlow, domain=DOMAIN):
 
     def __init__(self) -> None:
         """Start empty."""
-        self._file: YearFile | None = None
-        self._towns: dict[str, str] = {}  # of Szelektív Nonprofit Kft., with the slugs of their pages
+        self._towns: dict[str, list[CalendarSource]] = {}  # the sources of each, the preferred one first
+        self._missing: list[str] = []  # the online sources that are not available now
+        self._source: CalendarSource
+        self._calendar: YearCalendar
         self._town = ""
-        self._slug: str | None = None
         self._street: str | None = None
-        self._district: str | None = None
+        self._districts: list[str] = []
+        self._questions: list[Question] = []
 
     @staticmethod
     @callback
@@ -98,111 +99,110 @@ class HulladekConfigFlow(ConfigFlow, domain=DOMAIN):
         """The reminders."""
         return OptionsFlow()
 
-    async def async_step_user(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        """The provider."""
-        return self.async_show_menu(step_id="user", menu_options=["vertikal", "szelektiv"])
+    async def _load_towns(self) -> None:
+        sources = [async_get(self.hass, key) for key in SOURCES]
+        await asyncio.gather(*(source.async_check() for source in sources))
+        self._missing = [source.name for source in sources if source.online and not source.towns()]
+        for source in sources:
+            for town in source.towns():
+                self._towns.setdefault(town, []).append(source)
 
-    async def async_step_szelektiv(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        """The town, from Szelektív Nonprofit Kft."""
-        if not self._towns:
-            try:
-                self._towns = await async_get_towns(self.hass)
-            except ClientError, TimeoutError, ValueError, InvalidFile:
-                return self.async_abort(reason="cannot_connect")
+    async def _choose_town(self, town: str) -> str | None:
+        """Use the first source that can tell the days of the town. What went wrong with the preferred one, if none can."""
+        problems = []
+        for source in self._towns[town]:
+            if problem := await source.async_prepare(town):
+                problems.append(problem)
+                continue
+            self._town, self._source, self._calendar = town, source, source.towns()[town]
+            return None
+        return problems[0]
+
+    @property
+    def _place(self) -> Place:
+        return Place(self._town, self._street, tuple(self._districts), self._source.key, self._source.slug)
+
+    async def async_step_user(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The town."""
         errors = {}
+        if not self._towns:
+            await self._load_towns()
+            if self._missing:
+                errors["base"] = "unavailable"
         if user_input is not None and user_input.get(CONF_TOWN) not in self._towns:
             errors[CONF_TOWN] = "not_in_list"
+        elif user_input is not None and (problem := await self._choose_town(user_input[CONF_TOWN])):
+            errors["base"] = problem
         elif user_input is not None:
-            self._town = user_input[CONF_TOWN]
-            self._slug = self._towns[self._town]
-            await self.async_set_unique_id(f"{PROVIDER_SZELEKTIV}|{self._slug}")
-            self._abort_if_unique_id_configured()
-            # Its calendar is only known now: there may be none, or one that cannot be read
-            source = async_get_szelektiv_source(self.hass, self._town, self._slug)
-            await source.async_check()
-            if source.files:
-                return await self.async_step_reminders()
-            await async_remove_szelektiv_source(self.hass, self._town, self._slug)
-            errors[CONF_TOWN] = "not_understood" if source.refused else "no_calendar" if source.answered else "not_reachable"
+            if not self._calendar.streets(self._town):
+                return await self._ask_districts()
+            return await (self.async_step_street() if self._calendar.street_required else self.async_step_street_or_district())
         return self.async_show_form(
-            step_id="szelektiv",
-            data_schema=_choice(CONF_TOWN, sorted(self._towns, key=_alphabetic)),
+            step_id="user",
+            data_schema=_choice(CONF_TOWN, sorted(self._towns, key=sort_key)),
             errors=errors,
-            description_placeholders={"page": SZELEKTIV_LIST},
-        )
-
-    async def async_step_vertikal(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        """The town, from VERTIKAL Group."""
-        if self._file is None:
-            source = async_get_source(self.hass)
-            await source.async_check()
-            # The newest one: in December the town may be new in next year's, or only that one is there
-            self._file = source.files[max(source.files)] if source.files else None
-            if self._file is None:
-                return self.async_abort(reason="cannot_connect")
-        errors = {}
-        if user_input is not None and user_input.get(CONF_TOWN) not in self._file.towns:
-            errors[CONF_TOWN] = "not_in_list"
-        elif user_input is not None:
-            self._town = user_input[CONF_TOWN]
-            return await (self.async_step_street() if self._file.streets(self._town) else self._to_reminders())
-        return self.async_show_form(
-            step_id="vertikal",
-            data_schema=_choice(CONF_TOWN, self._file.towns),
-            errors=errors,
-            description_placeholders={"page": PAGE},
+            description_placeholders={"page": PAGE, "szelektiv": SZELEKTIV_LIST, "missing": ", ".join(self._missing)},
         )
 
     async def async_step_street(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """The street, in the towns with districts."""
-        assert self._file
-        streets = self._file.streets(self._town)
+        streets = self._calendar.streets(self._town)
         errors = {}
-        if user_input is not None and user_input.get(CONF_STREET) not in streets:
+        street = (user_input or {}).get(CONF_STREET) or None
+        if user_input is not None and street not in (streets if self._calendar.street_required else [None, *streets]):
             errors[CONF_STREET] = "not_in_list"
         elif user_input is not None:
-            self._street = user_input[CONF_STREET]
-            several = len(self._file.districts(self._town, self._street)) > 1
-            return await (self.async_step_district() if several else self._to_reminders())
+            self._street = street
+            return await self._ask_districts()
         return self.async_show_form(
-            step_id="street",
+            step_id="street" if self._calendar.street_required else "street_or_district",
             data_schema=_choice(CONF_STREET, streets),
             errors=errors,
             description_placeholders={"town": self._town},
         )
 
-    async def async_step_district(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
-        """The district, in the few streets with more than one."""
-        assert self._file and self._street
-        districts = self._file.districts(self._town, self._street)
-        errors = {}
-        if user_input is not None and user_input.get(CONF_DISTRICT) not in districts:
-            errors[CONF_DISTRICT] = "not_in_list"
-        elif user_input is not None:
-            self._district = user_input[CONF_DISTRICT]
-            return await self._to_reminders()
-        return self.async_show_form(
-            step_id="district",
-            data_schema=_choice(CONF_DISTRICT, districts),
-            errors=errors,
-            description_placeholders={"street": self._street},
-        )
+    async def async_step_street_or_district(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """The same, where the street may be left empty; only the text of the form differs."""
+        return await self.async_step_street(user_input)
 
-    async def _to_reminders(self) -> ConfigFlowResult:
-        await self.async_set_unique_id("|".join((self._town, self._street or "", self._district or "")))
+    async def _ask_districts(self) -> ConfigFlowResult:
+        self._districts = []
+        self._questions = self._calendar.questions(self._town, self._street)
+        return await self._next_question()
+
+    async def _next_question(self) -> ConfigFlowResult:
+        if len(self._districts) < len(self._questions):
+            return await self.async_step_district()
+        await self.async_set_unique_id(self._place.unique_id)
         self._abort_if_unique_id_configured()
         return await self.async_step_reminders()
+
+    async def async_step_district(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
+        """What the street does not decide: once for each way the town is divided."""
+        question = self._questions[len(self._districts)]
+        errors = {}
+        if user_input is not None and user_input.get(CONF_DISTRICT) not in question.districts:
+            errors[CONF_DISTRICT] = "not_in_list"
+        elif user_input is not None:
+            self._districts.append(user_input[CONF_DISTRICT])
+            return await self._next_question()
+        return self.async_show_form(
+            step_id="district",
+            data_schema=_choice(CONF_DISTRICT, question.districts, question.districts),
+            errors=errors,
+            description_placeholders={"about": question.about},
+        )
 
     async def async_step_reminders(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """When and where to remind."""
         if user_input is not None:
-            data = {CONF_TOWN: self._town, CONF_STREET: self._street, CONF_DISTRICT: self._district}
-            if self._slug:
-                data |= {CONF_PROVIDER: PROVIDER_SZELEKTIV, CONF_SLUG: self._slug}
-            place = Place(self._town, self._street, self._district)
-            return self.async_create_entry(title=place.name, data=data, options={**DEFAULT_OPTIONS, **user_input})
+            place = self._place
+            return self.async_create_entry(title=place.name, data=place.as_data(), options={**DEFAULT_OPTIONS, **user_input})
+        out_by = self._source.out_by(self._place)
         return self.async_show_form(
-            step_id="reminders", data_schema=self.add_suggested_values_to_schema(REMINDERS, DEFAULT_OPTIONS)
+            step_id="reminders",
+            data_schema=self.add_suggested_values_to_schema(REMINDERS, {**DEFAULT_OPTIONS, CONF_MORNING_TIME: _before(out_by)}),
+            description_placeholders={"out_by": out_by},
         )
 
 
@@ -231,7 +231,12 @@ class OptionsFlow(OptionsFlowWithReload):
         if user_input is not None:
             return self.async_create_entry(data={CONF_TARGETS: [], **user_input})
         current = {**DEFAULT_OPTIONS, **self.config_entry.options}
-        return self.async_show_form(step_id="reminders", data_schema=self.add_suggested_values_to_schema(REMINDERS, current))
+        place = Place.from_data(self.config_entry.data)
+        return self.async_show_form(
+            step_id="reminders",
+            data_schema=self.add_suggested_values_to_schema(REMINDERS, current),
+            description_placeholders={"out_by": async_get(self.hass, place.source).out_by(place)},
+        )
 
     async def async_step_bill(self, user_input: dict[str, Any] | None = None) -> ConfigFlowResult:
         """Choose the PDF."""

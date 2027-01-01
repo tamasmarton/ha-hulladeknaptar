@@ -1,0 +1,547 @@
+# Forrás: https://www.dtkh.hu/dl/city/2547/2220_Vecs%C3%A9s_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# Kézzel készült. Az utcalisták a https://www.dtkh.hu/telepules oldalon Vecsésnél lévő, 2026. júniusi PDF-ekből valók.
+# Január 1. és március 29. helyett a következő munkanapon viszik a vegyeset, a szürke körzet szelektívjét március 30-án.
+# A zöldhulladékot április 1-jétől, illetve 6-tól hetente viszik; záró napot a naptár nem ír, ezért itt az év végéig tart.
+town: Vecsés
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Hétfő
+        collections:
+          vegyes:
+            weekly: hétfő
+            dates:
+              3: [30]
+            except:
+              3: [29]
+        streets:
+          - Ágnes utca
+          - Ágoston utca
+          - Bem utca
+          - Botond utca
+          - Csaba utca
+          - Ecseri utca
+          - Előd utca
+          - Erzsébet utca
+          - Ferenc utca
+          - Fő út (páratlan)
+          - Gizella utca
+          - György utca
+          - István utca
+          - Kellner Dr. utca
+          - Küküllői út
+          - László utca
+          - Lőrinci utca
+          - Malom utca
+          - Mátyás utca
+          - Mihály utca
+          - Pál utca
+          - Péter utca
+          - Rózsa utca
+          - Tass utca
+          - Temető utca
+          - Tinódi utca
+          - Tó utca
+          - Üllői utca
+          - Vágóhíd utca
+          - Valéria utca
+          - Város utca
+          - Vigyázó Ferenc utca
+      - name: Kedd
+        collections:
+          vegyes:
+            weekly: kedd
+        streets:
+          - Ádám utca
+          - Ady Endre utca
+          - Ady köz
+          - Akácfa utca
+          - András utca
+          - Angyal utca
+          - Bánya utca
+          - Bokor utca
+          - Csillag utca
+          - Diófa utca
+          - Éva utca
+          - Fő út (páros - 130-ig, Üllő felé)
+          - Gr. Vécsey Károly utca
+          - Hársfa utca
+          - Hold utca
+          - Ibolya utca
+          - Iskola utca
+          - Jókai Mór utca
+          - József utca
+          - Kálmán utca
+          - Kereszt utca
+          - Liliom utca
+          - Nándor utca
+          - Nap utca
+          - Nefelejcs utca
+          - Nyárfa utca
+          - Pipacs utca
+          - Róder Imre utca
+          - Sétáló út
+          - Sorompó utca
+          - Szép utca
+          - Sziget utca
+          - Szív utca
+          - Tamás utca
+          - Telepi út (páros oldal)
+          - Teréz utca
+          - Tölgyfa utca
+          - Tompa utca
+          - Török Ignác utca
+          - Tündér utca
+          - Vaspálya utca
+          - Vasvári Pál utca
+          - Virág utca
+          - Wesselényi utca
+          - Zöldfa utca
+          - Zrínyi utca (Toldi-vasút között 37-ig és 42-ig)
+          - Zsák utca
+      - name: Szerda
+        collections:
+          vegyes:
+            weekly: szerda
+        streets:
+          - Álmos utca
+          - Anna utca
+          - Árpád utca
+          - Attila utca
+          - Bajcsy-Zsilinszky utca
+          - Bartók Béla utca
+          - Batthyány utca
+          - Bertalan utca
+          - Berzsenyi utca
+          - Bulcsu utca
+          - Eötvös utca
+          - Erkel Ferenc utca
+          - Fő út (páros - 132-től, Bp felé)
+          - Hunyadi utca
+          - János utca
+          - József Attila utca
+          - Károly utca
+          - Katona József utca
+          - Kisfaludy utca
+          - Kölcsey utca
+          - Könyök utca
+          - Kossuth Lajos utca
+          - Lajos utca
+          - Lakótelepi boltok
+          - Lehel utca
+          - Magdolna utca
+          - Magyar utca
+          - Margit utca
+          - Mária utca
+          - Miklós utca
+          - Petőfi Sándor utca
+          - Rákóczi utca
+          - Sándor utca
+          - Szent István tér
+          - Telepi út (páratlan oldal)
+          - Vértesi Nándor utca
+          - Vörösmarty utca
+      - name: Csütörtök
+        collections:
+          vegyes:
+            weekly: csütörtök
+        streets:
+          - Almáskert utca
+          - Andrássy Gyula utca
+          - Báró Sina Simon utca
+          - Baross Gábor utca
+          - Bessenyői utca
+          - Besztercei utca
+          - Csavar utca
+          - Damjanich utca
+          - Dózsa György út (páratlan)
+          - Fáskerti utca
+          - Felsőhalom dűlő
+          - Fuvaros utca
+          - Gammel József utca
+          - Ganz utca
+          - Gárdonyi Géza utca
+          - Görgei utca
+          - Halmi utca
+          - Halmy József tér
+          - Ipar utca
+          - Kikindai utca
+          - Klapka utca
+          - Kodály Zoltán utca
+          - Kós Károly utca
+          - Lévai utca
+          - Liszt Ferenc utca
+          - Mikszáth Kálmán utca
+          - Móricz Zsigmond utca
+          - Munkácsy Mihály utca
+          - Présház utca
+          - Raktár utca
+          - Sárosi utca
+          - Szabadkai utca
+          - Szállító utca
+          - Széchenyi köz
+          - Széchenyi utca
+          - Szemere utca
+          - Szőllőskert utca
+          - Szondi utca
+          - Táncsics Mihály utca
+          - Tarnóczai utca
+          - Tengely utca
+          - Tisza Kálmán utca
+          - Torockói utca
+          - Üllői út
+          - Vághy Kálmán utca
+          - Wass Albert utca
+          - Wekerle Sándor utca
+          - Zilahi utca
+      - name: Péntek
+        collections:
+          vegyes:
+            weekly: péntek
+            dates:
+              1: [4]
+            except:
+              1: [1]
+        streets:
+          - Achim András utca
+          - Apaffy utca
+          - Arany János utca
+          - Aulich Lajos utca
+          - Barcsai utca
+          - Báthori utca
+          - Bercsényi utca
+          - Bethlen utca
+          - Bocskai utca
+          - Budai Nagy Antal utca
+          - Deák Ferenc utca
+          - Dessewffy Arisztid utca
+          - Dobó Katica utca
+          - Dózsa György út (páros)
+          - Erzsébet tér
+          - Gr. Leiningen Károly utca
+          - Gyár utca
+          - Kinizsi utca
+          - Kiss Ernő utca
+          - Knézich Károly utca
+          - Külső Gyáli út
+          - Lahner György utca
+          - Lázár Vilmos utca
+          - Lórántffy utca
+          - Major utca
+          - Nagysándor József utca
+          - Pöltenberg Ernő utca
+          - Schweidel József utca
+          - Toldy Ferenc utca
+          - Zrínyi utca (Toldi-Budai Nagy A. között 39-től és 44-től)
+  - name: Szelektív hulladék
+    districts:
+      - name: Sárga körzet (hétfő)
+        collections:
+          szelektiv:
+            dates:
+              1: [11, 25]
+              2: [8, 22]
+              3: [8, 22]
+              4: [5, 19]
+              5: [3, 17, 31]
+              6: [14, 28]
+              7: [12, 26]
+              8: [9, 23]
+              9: [6, 20]
+              10: [4, 18]
+              11: [1, 15, 29]
+              12: [13, 27]
+        streets:
+          - Ágnes utca
+          - Ágoston utca
+          - Álmos utca
+          - Anna utca
+          - Árpád utca
+          - Attila utca
+          - Bajcsy-Zsilinszky utca
+          - Bartók Béla utca
+          - Batthyány utca
+          - Bertalan utca
+          - Berzsenyi utca
+          - Bulcsu utca
+          - Eötvös utca
+          - Erkel Ferenc utca
+          - Erzsébet utca
+          - Fő út (a páros oldal a Telepi úttól és a páratlan oldal az Ecseri utcától Budapest felé)
+          - Gizella utca
+          - Hunyadi utca
+          - János utca
+          - József Attila utca
+          - Károly utca
+          - Katona József utca
+          - Kellner Dr. utca
+          - Kisfaludy utca
+          - Kölcsey utca
+          - Könyök utca
+          - Kossuth Lajos utca
+          - Lajos utca
+          - Lakótelepi boltok
+          - Lehel utca
+          - Magdolna utca
+          - Magyar utca
+          - Margit utca
+          - Mária utca
+          - Mátyás utca (Ecseri utcától Budapest felé)
+          - Miklós utca
+          - OTP lakótelep
+          - Petőfi Sándor utca
+          - Rákóczi utca
+          - Rózsa utca
+          - Sándor utca
+          - Szent István tér
+          - Tass utca
+          - Telepi út (páratlan oldal)
+          - Temető utca
+          - Tinódi utca
+          - Vágóhíd utca
+          - Valéria utca
+          - Vértesi Nándor utca
+          - Vigyázó Ferenc utca
+          - Vörösmarty utca
+      - name: Szürke körzet (hétfő)
+        collections:
+          szelektiv:
+            dates:
+              1: [4, 18]
+              2: [1, 15]
+              3: [1, 15, 30]
+              4: [12, 26]
+              5: [10, 24]
+              6: [7, 21]
+              7: [5, 19]
+              8: [2, 16, 30]
+              9: [13, 27]
+              10: [11, 25]
+              11: [8, 22]
+              12: [6, 20]
+        streets:
+          - Ádám utca
+          - Ady Endre utca
+          - Ady köz
+          - Akácfa utca
+          - András utca
+          - Angyal utca
+          - Bánya utca
+          - Bokor utca
+          - Csillag utca
+          - Diófa utca
+          - Ecseri utca
+          - Éva utca
+          - Ferenc utca
+          - Fő út (a páros oldal a Telepi úttól és a páratlan oldal az Ecseri utcától Üllő felé)
+          - Hársfa utca
+          - Hold utca
+          - Ibolya utca
+          - Iskola utca
+          - István utca
+          - Jókai Mór utca
+          - József utca
+          - Kálmán utca
+          - Kereszt utca
+          - Liliom utca
+          - Malom utca
+          - Mátyás utca (Ecseri utcától Üllő felé)
+          - Mihály utca
+          - Nándor utca
+          - Nap utca
+          - Nefelejcs utca
+          - Nyárfa utca
+          - OTP lakótelep (csak a szelektív kukák)
+          - Pipacs utca
+          - Róder Imre utca
+          - Sorompó utca
+          - Szép utca
+          - Sziget köz
+          - Sziget utca
+          - Szív utca
+          - Tamás utca
+          - Telepi út (páros oldal)
+          - Teréz utca (Bánya utcától a vasút felé)
+          - Tó utca
+          - Tölgyfa utca
+          - Tompa utca
+          - Tündér utca
+          - Üllői utca
+          - Város utca
+          - Vaspálya utca
+          - Vasvári Pál utca
+          - Virág utca
+          - Wesselényi utca
+          - Zöldfa utca
+          - Zrínyi utca (Bánya utcától a vasút felé)
+          - Zsák utca
+      - name: Zöld körzet (szerda)
+        collections:
+          szelektiv:
+            dates:
+              1: [13, 27]
+              2: [10, 24]
+              3: [10, 24]
+              4: [7, 21]
+              5: [5, 19]
+              6: [2, 16, 30]
+              7: [14, 28]
+              8: [11, 25]
+              9: [8, 22]
+              10: [6, 20]
+              11: [3, 17]
+              12: [1, 15, 29]
+        streets:
+          - Alig utca
+          - Almáskert utca
+          - Andrássy Gyula utca
+          - Báró Sina Simon utca
+          - Baross Gábor utca
+          - Bem utca
+          - Bessenyői utca
+          - Besztercei utca
+          - Botond utca
+          - Csaba utca
+          - Damjanich utca
+          - Dózsa György út (páratlan oldal és a 80-82. szám)
+          - Előd utca
+          - Erdő utca
+          - Fáskerti utca
+          - Felsőhalom dűlő
+          - Fuvaros utca
+          - Gammel József utca
+          - Ganz utca
+          - Gárdonyi Géza utca
+          - Görgei utca
+          - Gyár utca
+          - György utca
+          - Halmi utca
+          - Halmy József tér
+          - Harkály köz
+          - Horthy István utca
+          - Ipar utca
+          - Kerékkötő utca
+          - Kikindai utca
+          - Klapka utca
+          - Kodály Zoltán utca
+          - Kós Károly utca
+          - Küküllői út
+          - Külső Gyáli út
+          - László utca
+          - Lévai utca
+          - Liszt Ferenc utca
+          - Lőrinci utca
+          - Mikszáth Kálmán utca
+          - Móricz Zsigmond utca
+          - Munkácsy Mihály utca
+          - Pál utca
+          - Péter utca
+          - Présház utca
+          - Raktár utca
+          - Sárosi utca
+          - Szabadkai utca
+          - Szállító utca
+          - Széchenyi köz
+          - Széchenyi utca
+          - Szemere utca
+          - Szőllőskert utca
+          - Szondi utca
+          - Tamási Áron utca
+          - Táncsics Mihály utca
+          - Tarnóczai utca
+          - Tengely utca
+          - Tisza Kálmán utca
+          - Torockói utca
+          - Üllői út
+          - Vághy Kálmán utca
+          - Wass Albert utca
+          - Wekerle Sándor utca
+          - Zilahi utca
+      - name: Kék körzet (szerda)
+        collections:
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+        streets:
+          - Achim András utca
+          - Apaffy utca
+          - Arany János utca
+          - Aulich Lajos utca
+          - Barcsai utca
+          - Báthori utca
+          - Bercsényi utca
+          - Bethlen utca
+          - Bocskai utca
+          - Budai Nagy Antal utca
+          - Deák Ferenc utca
+          - Dessewffy Arisztid utca
+          - Dobó Katica utca
+          - Dózsa György út (páros oldal Budai Nagy Antalig)
+          - Erzsébet tér
+          - Gr. Leiningen Károly utca
+          - Gr. Vécsey Károly utca
+          - Kinizsi utca
+          - Kiss Ernő utca
+          - Knézich Károly utca
+          - Lahner György utca
+          - Lázár Vilmos utca
+          - Lórántffy utca
+          - Major utca
+          - Nagysándor József utca
+          - Nőszirom köz
+          - Patak köz
+          - Pöltenberg Ernő utca
+          - Schweidel József utca
+          - Sétáló út
+          - Teréz utca (Bánya utcától a lakópark felé)
+          - Toldy Ferenc utca
+          - Török Ignác utca
+          - Zrínyi utca (Bánya utcától Budai Nagy Antal felé)
+  - name: Zöldhulladék és fenyőfa
+    districts:
+      - name: 'A vasúttól északra: Felsőtelep, Falu stb. (kedd)'
+        collections:
+          zold:
+            dates:
+              4: [6, 13, 20, 27]
+              5: [4, 11, 18, 25]
+              6: [1, 8, 15, 22, 29]
+              7: [6, 13, 20, 27]
+              8: [3, 10, 17, 24, 31]
+              9: [7, 14, 21, 28]
+              10: [5, 12, 19, 26]
+              11: [2, 9, 16, 23, 30]
+              12: [7, 14, 21, 28]
+          fenyo:
+            dates:
+              1: [19]
+      - name: 'A vasúttól délre: Andrássy, Halmi stb. (csütörtök)'
+        collections:
+          zold:
+            dates:
+              4: [1, 8, 15, 22, 29]
+              5: [6, 13, 20, 27]
+              6: [3, 10, 17, 24]
+              7: [1, 8, 15, 22, 29]
+              8: [5, 12, 19, 26]
+              9: [2, 9, 16, 23, 30]
+              10: [7, 14, 21, 28]
+              11: [4, 11, 18, 25]
+              12: [2, 9, 16, 23, 30]
+          fenyo:
+            dates:
+              1: [21]

@@ -1,0 +1,37 @@
+# Forrás: https://szelektivkft.hu/megtekintes/980
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A naptár nem írja, mikor viszik a január 1-jei (péntek) vegyest, ezért itt a rendes napján áll.
+town: Kóka
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: péntek
+  szelektiv:
+    dates:
+      1: [8, 22]
+      2: [5, 19]
+      3: [5, 19]
+      4: [2, 16, 30]
+      5: [14, 28]
+      6: [11, 25]
+      7: [9, 23]
+      8: [6, 20]
+      9: [3, 17]
+      10: [1, 15, 29]
+      11: [12, 26]
+      12: [10, 24]
+  zold:
+    dates:
+      4: [1, 15, 29]
+      5: [13, 27]
+      6: [10, 24]
+      7: [8, 22]
+      8: [5, 19]
+      9: [2, 16, 30]
+      10: [14, 28]
+      11: [11, 25]
+  fenyo:
+    dates:
+      1: [21, 28]

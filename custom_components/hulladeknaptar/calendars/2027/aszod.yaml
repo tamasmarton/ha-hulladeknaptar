@@ -1,0 +1,38 @@
+# Forrás: https://szelektivkft.hu/megtekintes/966
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A társasházaktól hétfőn is elviszik a vegyest; ez itt nem szerepel.
+town: Aszód
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: csütörtök
+  szelektiv:
+    dates:
+      1: [14, 28]
+      2: [11, 25]
+      3: [11, 25]
+      4: [8, 22]
+      5: [6, 20]
+      6: [3, 17]
+      7: [1, 15, 29]
+      8: [12, 26]
+      9: [9, 23]
+      10: [7, 21]
+      11: [4, 18]
+      12: [2, 16, 30]
+  zold:
+    dates:
+      3: [4, 18]
+      4: [1, 15, 29]
+      5: [13, 27]
+      6: [10, 24]
+      7: [8, 22]
+      8: [5, 19]
+      9: [2, 16, 30]
+      10: [14, 28]
+      11: [11, 25]
+  fenyo:
+    dates:
+      1: [22, 29]

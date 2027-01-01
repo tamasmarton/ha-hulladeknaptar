@@ -1,0 +1,39 @@
+# Forrás: https://szelektivkft.hu/megtekintes/977
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Hévízgyörk
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: csütörtök
+  szelektiv:
+    dates:
+      1: [2, 15, 29]
+      2: [12, 26]
+      3: [12, 26]
+      4: [9, 23]
+      5: [7, 21]
+      6: [4, 18]
+      7: [2, 16, 30]
+      8: [13, 27]
+      9: [10, 24]
+      10: [8, 22]
+      11: [5, 19]
+      12: [3, 17, 31]
+  zold:
+    dates:
+      3: [13]
+      4: [10]
+      5: [15]
+      6: [12]
+      7: [10]
+      8: [14]
+      9: [11]
+      10: [9]
+      11: [13]
+      12: [11]
+  fenyo:
+    dates:
+      1: [20]
+      2: [3]

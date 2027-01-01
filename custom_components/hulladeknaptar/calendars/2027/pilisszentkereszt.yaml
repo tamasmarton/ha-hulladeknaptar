@@ -1,0 +1,38 @@
+# Forrás: https://www.pilisszentkereszt.hu/files/large/4045
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A forrás kép, ezért kézzel készült.
+town: Pilisszentkereszt
+year: 2027
+provider: Collect Viridis
+page: https://collectviridis.hu
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [12]
+      2: [9]
+      3: [9]
+      4: [6]
+      5: [4]
+      6: [1]
+      7: [13]
+      8: [10]
+      9: [7]
+      10: [5]
+      11: [2]
+      12: [14]
+  zold:
+    dates:
+      3: [19]
+      4: [16]
+      5: [21]
+      6: [18]
+      7: [16]
+      8: [20]
+      9: [17]
+      10: [15]
+      11: [19]
+  fenyo:
+    dates:
+      1: [15, 29]

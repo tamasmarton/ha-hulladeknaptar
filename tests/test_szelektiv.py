@@ -1,15 +1,23 @@
 """The calendars of Szelektív Nonprofit Kft."""
 
 from datetime import date, datetime
+from http import HTTPStatus
 
 import pytest
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.hulladeknaptar.const import DEFAULT_OPTIONS, DOMAIN, RETRY_INTERVAL, SZELEKTIV_LIST, SZELEKTIV_TOWN
+from custom_components.hulladeknaptar.const import (
+    CALENDAR_URL,
+    DEFAULT_OPTIONS,
+    DOMAIN,
+    RETRY_INTERVAL,
+    SZELEKTIV_LIST,
+    SZELEKTIV_TOWN,
+    URL,
+)
 from custom_components.hulladeknaptar.schedule import InvalidFile, Place, YearFile
-from custom_components.hulladeknaptar.szelektiv import KEY, Item, parse, parse_calendars, parse_towns, read_pdf
+from custom_components.hulladeknaptar.szelektiv import Item, parse, parse_calendars, parse_towns, read_pdf
 from homeassistant.config_entries import SOURCE_USER, ConfigEntryState
-from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers import entity_registry as er
 
 from .szelektiv_pdf import GARDEN, SORTED, pdf, texts
@@ -32,6 +40,18 @@ def _page(**calendars):
 
 def _items(**changes):
     return [Item(*piece) for piece in texts(**changes)]
+
+
+@pytest.fixture(autouse=True)
+def szelektiv_list(aioclient_mock):
+    """Each test has its own list. VERTIKAL has nothing, except where a test asks for its file first."""
+
+
+@pytest.fixture
+def no_vertikal(aioclient_mock):
+    """Egyfalva is in the file of VERTIKAL too."""
+    for year in (2026, 2027, 2028):
+        aioclient_mock.get(URL.format(year=year), status=HTTPStatus.NOT_FOUND)
 
 
 @pytest.fixture
@@ -128,13 +148,10 @@ def test_pages():
 
 async def _choose(hass, town):
     result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": SOURCE_USER})
-    result = await hass.config_entries.flow.async_configure(result["flow_id"], {"next_step_id": "szelektiv"})
-    if result["type"] is FlowResultType.ABORT:
-        return result
     return await hass.config_entries.flow.async_configure(result["flow_id"], {"town": town})
 
 
-async def test_setup(hass, site, freezer, hass_storage):
+async def test_setup(hass, no_vertikal, site, freezer, hass_storage):
     freezer.move_to("2026-12-31 08:00:00+01:00")
     result = await _choose(hass, "Egyfalva")
     assert result["step_id"] == "reminders"
@@ -162,23 +179,67 @@ async def test_setup(hass, site, freezer, hass_storage):
     [
         ({"text": _page(y2025=27)}, b"", "no_calendar"),
         ({"text": _page(y2027=970)}, pdf(texts(weekday="hétfő, kedd")), "not_understood"),
-        ({"status": 500}, b"", "not_reachable"),
+        ({"status": 500}, b"", "cannot_connect"),
     ],
     ids=["no_calendar", "not_understood", "not_reachable"],
 )
-async def test_no_usable_calendar(hass, aioclient_mock, freezer, hass_storage, page, content, error):
+async def test_no_usable_calendar(hass, no_vertikal, aioclient_mock, freezer, hass_storage, page, content, error):
     freezer.move_to("2027-01-02 12:00:00+01:00")
     aioclient_mock.get(SZELEKTIV_LIST, text=LIST)
     aioclient_mock.get(TOWN, **page)
     aioclient_mock.get(FILE.format(970), content=content)
-    assert (await _choose(hass, "Egyfalva"))["errors"] == {"town": error}
-    assert not hass.data[KEY]
-    assert not [key for key in hass_storage if key.startswith(DOMAIN)]
+    assert (await _choose(hass, "Egyfalva"))["errors"] == {"base": error}
+    assert not [key for key in hass_storage if key.startswith(f"{DOMAIN}.szelektiv")]
 
 
-async def test_no_list(hass, aioclient_mock):
+async def test_no_list(hass, source, aioclient_mock, freezer):
+    """The towns of the others can still be chosen."""
+    freezer.move_to("2027-01-02 12:00:00+01:00")
     aioclient_mock.get(SZELEKTIV_LIST, exc=TimeoutError)
-    assert (await _choose(hass, "Egyfalva"))["reason"] == "cannot_connect"
+    result = await hass.config_entries.flow.async_init(DOMAIN, context={"source": SOURCE_USER})
+    assert result["errors"] == {"base": "unavailable"}
+    assert result["description_placeholders"]["missing"] == "Szelektív Nonprofit Kft."
+    assert (await _choose(hass, "Egyfalva"))["step_id"] == "reminders"
+
+
+@pytest.mark.parametrize(
+    ("page", "content", "used"),
+    [
+        ({"text": _page(y2027=970)}, pdf(texts()), {"provider": "szelektiv", "slug": "egyfalva"}),
+        ({"text": _page(y2027=970)}, pdf(texts(weekday="hétfő, kedd")), {"source": "local"}),
+        ({"text": _page()}, b"", {"source": "local"}),
+        ({"exc": TimeoutError}, b"", {"source": "local"}),
+    ],
+    ids=["understood", "not_understood", "no_calendar", "not_reachable"],
+)
+async def test_file_in_place_of_the_site(hass, no_vertikal, aioclient_mock, calendars, freezer, page, content, used):
+    """A town that has a file too: the file is for when the site cannot tell the days."""
+    freezer.move_to("2027-01-02 12:00:00+01:00")
+    (calendars / "2027").mkdir()
+    (calendars / "2027" / "egyfalva.yaml").write_text(
+        "town: Egyfalva\nyear: 2027\nprovider: Minta\npage: https://example.com\ncollections: {vegyes: {weekly: kedd}}\n",
+        encoding="utf-8",
+    )
+    aioclient_mock.get(CALENDAR_URL.format(year=2027, name="egyfalva"), status=HTTPStatus.NOT_FOUND)
+    aioclient_mock.get(SZELEKTIV_LIST, text=LIST)
+    aioclient_mock.get(TOWN, **page)
+    aioclient_mock.get(FILE.format(970), content=content)
+    result = await _choose(hass, "Egyfalva")
+    assert result["step_id"] == "reminders"
+    result = await hass.config_entries.flow.async_configure(
+        result["flow_id"], {k: v for k, v in DEFAULT_OPTIONS.items() if k != "targets"}
+    )
+    assert result["data"].items() >= used.items()
+    await hass.async_block_till_done()
+    assert result["result"].state is ConfigEntryState.LOADED
+
+
+def test_place_of_an_earlier_version(town):
+    """What the version with the menu of the providers saved is still read, and written the same way."""
+    place = Place.from_data(town.data)
+    assert (place.source, place.slug) == ("szelektiv", "egyfalva")
+    assert place.as_data() == town.data
+    assert place.unique_id == "szelektiv|egyfalva"
 
 
 async def test_updates(hass, site, town, freezer):

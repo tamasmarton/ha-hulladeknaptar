@@ -1,0 +1,38 @@
+# Forrás: https://www.dtkh.hu/dl/city/2714/2209_P%C3%A9teri_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Péteri
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [6, 20]
+      2: [3, 17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [10, 24]
+      12: [8, 22]
+  zold:
+    dates:
+      2: [15]
+      3: [15]
+      4: [12]
+      5: [10]
+      6: [7]
+      7: [5]
+      8: [2, 30]
+      9: [27]
+      10: [25]
+      11: [22]
+      12: [20]
+  fenyo:
+    dates:
+      1: [18, 25]

@@ -1,0 +1,78 @@
+# Forrás: https://www.dtkh.hu/dl/city/2737/2337_D%C3%A9legyh%C3%A1za_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# Az üdülő novemberi és decemberi zöldhulladék-napjai (3, 17; 1, 15, 29) a naptárban nem folytatják a kéthetes rendet;
+# itt úgy szerepelnek, ahogy kiadták.
+town: Délegyháza
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+zonings:
+  - name: Településrész
+    districts:
+      - name: Délegyháza (kedd)
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [7, 21]
+              2: [4, 18]
+              3: [4, 18]
+              4: [1, 15, 29]
+              5: [13, 27]
+              6: [10, 24]
+              7: [8, 22]
+              8: [5, 19]
+              9: [2, 16, 30]
+              10: [14, 28]
+              11: [11, 25]
+              12: [9, 23]
+          zold:
+            dates:
+              2: [1, 15]
+              3: [1, 15, 29]
+              4: [12, 26]
+              5: [10, 24]
+              6: [7, 21]
+              7: [5, 19]
+              8: [2, 16, 30]
+              9: [13, 27]
+              10: [11, 25]
+              11: [8, 22]
+              12: [6, 20]
+          fenyo:
+            dates:
+              1: [12, 26]
+      - name: Délegyháza üdülő (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [5, 19]
+              2: [2, 16]
+              3: [2, 16, 30]
+              4: [13, 27]
+              5: [11, 25]
+              6: [8, 22]
+              7: [6, 20]
+              8: [3, 17, 31]
+              9: [14, 28]
+              10: [12, 26]
+              11: [9, 23]
+              12: [7, 21]
+          zold:
+            dates:
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [3, 17]
+              12: [1, 15, 29]
+          fenyo:
+            dates:
+              1: [7, 21]

@@ -1,0 +1,108 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/Szelektiv-hulladekok-gyujtesenek-utemezese-2027-farmos.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Farmos
+year: 2027
+provider: NHSZ Szolnok
+page: https://nhszszolnok.hu
+collections:
+  szelektiv:
+    dates:
+      1: [15, 29]
+      2: [12, 26]
+      3: [12, 26]
+      4: [9, 23]
+      5: [7, 21]
+      6: [4, 18]
+      7: [2, 16, 30]
+      8: [13, 27]
+      9: [10, 24]
+      10: [8, 22]
+      11: [5, 19]
+      12: [3, 17, 31]
+  zold:
+    dates:
+      4: [22]
+      5: [20]
+      6: [17]
+      7: [15]
+      8: [12]
+      9: [9]
+      10: [7]
+      11: [4]
+  fenyo:
+    dates:
+      1: [14, 28]
+zonings:
+  - name: Vegyes hulladék
+    districts:
+      - name: Hétfő
+        collections:
+          vegyes:
+            weekly: hétfő
+        streets:
+          - Ady Endre utca
+          - Béke út
+          - Bethlen Gábor utca
+          - Dózsa György utca
+          - Előd utca
+          - Fő tér
+          - Hunyadi János utca
+          - Jászberényi út
+          - Jókai Mór utca
+          - Karinthy utca
+          - Kölcsey Ferenc utca
+          - Mikszáth Kálmán utca
+          - Nyárvesztői út
+          - Paskomi út
+          - Petőfi Sándor utca
+          - Rózsa köz
+          - Szabadság utca
+          - Szarvas utca
+          - Szelei út
+          - Szentgyörgyi út
+          - Tavasz utca
+      - name: Szerda
+        collections:
+          vegyes:
+            weekly: szerda
+        streets:
+          - Apponyi utca
+          - Arany János utca
+          - Árpád utca
+          - Bacsó Béla utca
+          - Bajcsy-Zsilinszky utca
+          - Bartók Béla utca
+          - Báthori utca
+          - Bem utca
+          - Bercsényi utca
+          - Bocskai utca
+          - Damjanich utca
+          - Deák Ferenc utca
+          - Eötvös utca
+          - Hársfa utca
+          - József Attila utca
+          - Kiss utca
+          - Kossuth Lajos utca
+          - Lévai dűlő
+          - Mátyás király utca
+          - Muszaly
+          - Nagykátai út
+          - Pénztárnok utca
+          - Posta utca
+          - Rákóczi Ferenc utca
+          - Rákóczi út
+          - Rigó utca
+          - Sport utca
+          - Széchenyi utca
+          - Táncsics Mihály utca
+          - Templom utca
+          - Tó köz
+          - Toldi utca
+          - Tüzér utca
+          - Új utca
+          - Vadász utca
+          - Vasút sor
+          - Viola utca
+          - Virág utca
+          - Zrínyi utca
+          - Zsófi utca

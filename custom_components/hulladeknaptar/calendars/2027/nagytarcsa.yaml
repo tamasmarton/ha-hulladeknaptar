@@ -1,0 +1,228 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2142_Nagytarcsa_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A Rákóczi utca és a Vadrózsa utca a naptárban is két körzetben szerepel, ezeknél a beállítás rákérdez.
+town: Nagytarcsa
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+zonings:
+  - name: Vegyes, szelektív és zöldhulladék
+    districts:
+      - name: I. körzet (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+          zold:
+            dates:
+              3: [10, 24]
+              4: [7, 21]
+              5: [5, 19]
+              6: [2, 16, 30]
+              7: [14, 28]
+              8: [11, 25]
+              9: [8, 22]
+              10: [6, 20]
+              11: [3, 17]
+              12: [1, 15, 29]
+          fenyo:
+            dates:
+              1: [13, 27]
+              2: [10, 24]
+        streets:
+          - Ady Endre utca
+          - Akácfa utca
+          - Arany János utca
+          - Bánki Donát utca
+          - Bocskai utca
+          - Dózsa György utca
+          - Ezerjó utca
+          - Fasor utca
+          - Gyöngyvirág utca
+          - Hárslevelű utca
+          - Hegybíró utca
+          - Honfoglalás utca
+          - Honvéd utca
+          - Hordó utca
+          - Iskola utca
+          - Jedlik Ányos utca
+          - Kossuth Lajos utca
+          - Laktanya utca
+          - Leányka utca
+          - Millennium utca
+          - Múzeumkert utca
+          - Nektár utca
+          - Othelló utca
+          - Petőfi Sándor utca
+          - Puskás Tivadar utca
+          - Rákóczi utca
+          - Rét utca
+          - Rózsa utca
+          - Somló utca
+          - Sport utca
+          - Széchenyi utca
+          - Szőlő utca
+          - Szőlőhegyi utca
+          - Teller Ede utca
+          - Tessedik Sámuel utca
+          - Tokaji utca
+          - Tompa Mihály utca
+          - Vadvirág utca
+          - Vincellér utca
+          - Zrínyi utca
+      - name: II. körzet (kedd)
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+          zold:
+            dates:
+              3: [10, 24]
+              4: [7, 21]
+              5: [5, 19]
+              6: [2, 16, 30]
+              7: [14, 28]
+              8: [11, 25]
+              9: [8, 22]
+              10: [6, 20]
+              11: [3, 17]
+              12: [1, 15, 29]
+          fenyo:
+            dates:
+              1: [13, 27]
+              2: [10, 24]
+        streets:
+          - Árpád fejedelem utca
+          - Bartók Béla utca
+          - Báthory István utca
+          - Bíborka utca
+          - Bodza utca
+          - Boglárka utca
+          - Cserfa utca
+          - Csontváry utca
+          - Erkel Ferenc utca
+          - Füzesligeti út
+          - Fűzfa utca
+          - Gesztenye sor
+          - Hársfa utca
+          - Ibolya utca
+          - Iglic utca
+          - Jókai utca
+          - Kamilla köz
+          - Kökény utca
+          - Levendula utca
+          - Liszt Ferenc utca
+          - Mátyás király utca
+          - Mező utca
+          - Munkácsy utca
+          - Nadály utca
+          - Nyárfa utca
+          - Nyírfa utca
+          - Orchidea utca
+          - Paál László utca
+          - Pipacs utca
+          - Repce köz
+          - Rozmaring utca
+          - Somfa utca
+          - Szent Imre herceg utca
+          - Szent István utca
+          - Szilfa utca
+          - Sztehlo Gábor utca
+          - Tölgyfa utca
+          - Tsz major
+          - Vadrózsa utca
+          - Zsálya utca
+          - Zsurló utca
+      - name: III. körzet, ipari park (csütörtök)
+        collections:
+          vegyes:
+            weekly: csütörtök
+          szelektiv:
+            dates:
+              1: [13, 27]
+              2: [10, 24]
+              3: [10, 24]
+              4: [7, 21]
+              5: [5, 19]
+              6: [2, 16, 30]
+              7: [14, 28]
+              8: [11, 25]
+              9: [8, 22]
+              10: [6, 20]
+              11: [3, 17]
+              12: [1, 15, 29]
+        streets:
+          - Alsó ipari krt.
+          - Asbóth O. utca
+          - Csonka J. utca
+          - Daniella utca
+          - Déri Miksa utca
+          - Felső Ipari krt.
+          - Ganz Ábrahám utca
+          - Ipari út
+          - Kármán T. utca
+          - Neumann J. utca
+          - Szervíz út
+          - Tarcsai út
+          - Váltó utca
+      - name: IV. körzet, ipari park (péntek)
+        collections:
+          vegyes:
+            weekly: péntek
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+        streets:
+          - Alsó Ipari Krt. (Interfood)
+          - Cinkotai út
+          - Dolomit utca
+          - Gránit utca
+          - Kavicsbánya utca
+          - Nádas út
+          - Naplás út
+          - Nyár utca
+          - Pesti út
+          - Petőfi lakótelep
+          - Petőfi S. utca (dohánybolt)
+          - Rákóczi utca (COOP)
+          - Szilas út
+          - Tavasz utca
+          - Tél utca
+          - Vadrózsa utca

@@ -1,0 +1,39 @@
+# Forrás: https://www.dtkh.hu/dl/city/1976/2215_K%C3%A1va_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Káva
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: szerda
+  szelektiv:
+    dates:
+      1: [5, 19]
+      2: [2, 16]
+      3: [2, 16, 30]
+      4: [13, 27]
+      5: [11, 25]
+      6: [8, 22]
+      7: [6, 20]
+      8: [3, 17, 31]
+      9: [14, 28]
+      10: [12, 26]
+      11: [9, 23]
+      12: [7, 21]
+  zold:
+    dates:
+      1: [19]
+      2: [16]
+      3: [16]
+      4: [13]
+      5: [11]
+      6: [8]
+      7: [6]
+      8: [3, 31]
+      9: [28]
+      10: [26]
+      11: [23]
+      12: [21]
+  fenyo:
+    dates:
+      1: [12, 26]

@@ -5,7 +5,7 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 130
 target-version = "py314"
-extend-exclude = ["tools"]
+extend-exclude = ["tools/pictures"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM", "ASYNC"]

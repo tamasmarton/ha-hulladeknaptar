@@ -1,0 +1,39 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2117_Isaszeg_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Isaszeg
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+collections:
+  vegyes:
+    weekly: péntek
+  szelektiv:
+    dates:
+      1: [5, 19]
+      2: [2, 16]
+      3: [2, 16, 30]
+      4: [13, 27]
+      5: [11, 25]
+      6: [8, 22]
+      7: [6, 20]
+      8: [3, 17, 31]
+      9: [14, 28]
+      10: [12, 26]
+      11: [9, 23]
+      12: [7, 21]
+  zold:
+    dates:
+      3: [9, 23]
+      4: [6, 20]
+      5: [4, 18]
+      6: [1, 15, 29]
+      7: [13, 27]
+      8: [10, 24]
+      9: [7, 21]
+      10: [5, 19]
+      11: [2, 16, 30]
+      12: [14, 28]
+  fenyo:
+    dates:
+      1: [12, 26]
+      2: [9, 23]

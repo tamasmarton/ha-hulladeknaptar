@@ -1,0 +1,39 @@
+# Forrás: https://www.mohubudapest.hu/media/hulladeknaptarak/2027/2039_Pusztaz%C3%A1mor_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Pusztazámor
+year: 2027
+provider: MOHU Budapest
+page: https://www.mohubudapest.hu
+collections:
+  vegyes:
+    weekly: csütörtök
+  szelektiv:
+    dates:
+      1: [6]
+      2: [3]
+      3: [3, 31]
+      4: [28]
+      5: [26]
+      6: [23]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [13]
+      11: [10]
+      12: [8]
+  zold:
+    dates:
+      3: [27]
+      4: [10]
+      5: [8]
+      6: [5]
+      7: [3, 31]
+      8: [28]
+      9: [25]
+      10: [9, 23]
+      11: [6, 20]
+      12: [4]
+  fenyo:
+    dates:
+      1: [16]
+      2: [13]

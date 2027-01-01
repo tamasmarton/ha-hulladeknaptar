@@ -18,7 +18,8 @@ class HulladekEntity(CoordinatorEntity[HulladekCoordinator]):
         """Name it by its key."""
         super().__init__(coordinator)
         entry = coordinator.config_entry
-        self._attr_attribution = coordinator.source.name
+        provider, page = coordinator.source.credit(coordinator.place)
+        self._attr_attribution = provider or None
         self._attr_translation_key = key
         self._attr_unique_id = f"{entry.entry_id}_{key}"
         self._attr_device_info = DeviceInfo(
@@ -26,5 +27,5 @@ class HulladekEntity(CoordinatorEntity[HulladekCoordinator]):
             name=f"Hulladék {coordinator.place.name}",
             manufacturer="tamasmarton",
             entry_type=DeviceEntryType.SERVICE,
-            configuration_url=coordinator.source.page,
+            configuration_url=page or None,
         )

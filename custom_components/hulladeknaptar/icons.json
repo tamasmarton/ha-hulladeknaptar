@@ -7,6 +7,9 @@
       "last_sync": { "default": "mdi:cloud-sync-outline" },
       "vegyes": { "default": "mdi:trash-can" },
       "szelektiv": { "default": "mdi:recycle" },
+      "papir": { "default": "mdi:newspaper-variant-outline" },
+      "muanyag": { "default": "mdi:bottle-soda-classic-outline" },
+      "uveg": { "default": "mdi:bottle-wine-outline" },
       "zold": { "default": "mdi:leaf" },
       "fenyo": { "default": "mdi:pine-tree" }
     }

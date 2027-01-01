@@ -1,0 +1,71 @@
+# Forrás: https://eth-erd.hu/tarnok-2027-2/
+# A forrásban a napok csak színnel vannak jelölve; a színeket program olvasta ki.
+# A január 1-jei gyűjtést január 2-án (szombaton) pótolják (https://eth-erd.hu/unnepi-jaratrend/).
+town: Tárnok
+year: 2027
+provider: ÉTH
+page: https://eth-erd.hu/hulladeknaptar/
+collections:
+  szelektiv:
+    dates:
+      1: [7, 21]
+      2: [4, 18]
+      3: [4, 18]
+      4: [1, 15, 29]
+      5: [13, 27]
+      6: [10, 24]
+      7: [8, 22]
+      8: [5, 19]
+      9: [2, 16, 30]
+      10: [14, 28]
+      11: [11, 25]
+      12: [9, 23]
+  zold:
+    dates:
+      3: [11, 25]
+      4: [8, 22]
+      5: [6, 20]
+      6: [3, 17]
+      7: [1, 15, 29]
+      8: [12, 26]
+      9: [9, 23]
+      10: [7, 21]
+      11: [18]
+      12: [16]
+  fenyo:
+    dates:
+      1: [14]
+      2: [11]
+  uveg:
+    dates:
+      1: [23]
+      2: [20]
+      3: [20]
+      4: [17]
+      5: [15]
+      6: [19]
+      7: [17]
+      8: [21]
+      9: [18]
+      10: [16]
+      11: [20]
+      12: [18]
+zonings:
+  - name: Településrész (vegyes hulladék)
+    districts:
+      - name: Margitliget, Üdülőtelep, Berki, Falu, Odlúk
+        collections:
+          vegyes:
+            weekly: szerda
+      - name: Újtelep, Öreghegy
+        collections:
+          vegyes:
+            weekly: csütörtök
+      - name: Tárnokliget
+        collections:
+          vegyes:
+            weekly: péntek
+            dates:
+              1: [2]
+            except:
+              1: [1]

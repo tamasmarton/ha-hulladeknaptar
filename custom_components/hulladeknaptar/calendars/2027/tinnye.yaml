@@ -1,0 +1,36 @@
+# Forrás: https://nhsztatabanya.hu/feltoltesek/2027%20hulladeknaptarak/2086_Tinnye_Hullad%C3%A9knapt%C3%A1r2027.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Tinnye
+year: 2027
+provider: NHSZ Tatabánya
+page: https://nhsztatabanya.hu
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [20]
+      2: [17]
+      3: [17]
+      4: [21]
+      5: [12, 26]
+      6: [16, 30]
+      7: [14, 28]
+      8: [11, 25]
+      9: [15, 29]
+      10: [13, 27]
+      11: [17]
+      12: [15]
+  zold:
+    dates:
+      3: [8]
+      4: [12]
+      5: [10]
+      6: [14]
+      7: [12]
+      9: [13]
+      10: [11]
+      11: [8]
+  fenyo:
+    dates:
+      1: [11, 25]

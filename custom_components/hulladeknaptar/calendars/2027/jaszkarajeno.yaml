@@ -1,0 +1,23 @@
+# Forrás: https://nhszszolnok.hu/userfiles/letoltheto/Szelektiv-hulladekok-gyujtesenek-utemezese-2027-jaszkarajeno.pdf
+# A naptárban nincs zöldhulladék- és fenyőfajárat.
+town: Jászkarajenő
+year: 2027
+provider: NHSZ Szolnok
+page: https://nhszszolnok.hu
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [8]
+      2: [5]
+      3: [5]
+      4: [2, 30]
+      5: [28]
+      6: [25]
+      7: [23]
+      8: [20]
+      9: [17]
+      10: [15]
+      11: [12]
+      12: [10]

@@ -1,0 +1,76 @@
+# Forrás: https://www.dtkh.hu/dl/city/2730/2318_Szigetszentm%C3%A1rton_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Szigetszentmárton
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+zonings:
+  - name: Településrész
+    districts:
+      - name: Szigetszentmárton (kedd)
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+          zold:
+            dates:
+              2: [5]
+              3: [5]
+              4: [2, 30]
+              5: [28]
+              6: [25]
+              7: [23]
+              8: [20]
+              9: [17]
+              10: [15]
+              11: [12]
+              12: [10]
+          fenyo:
+            dates:
+              1: [8, 22]
+      - name: Szigetszentmárton üdülő (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [12, 26]
+              2: [9, 23]
+              3: [9, 23]
+              4: [6, 20]
+              5: [4, 18]
+              6: [1, 15, 29]
+              7: [13, 27]
+              8: [10, 24]
+              9: [7, 21]
+              10: [5, 19]
+              11: [2, 16, 30]
+              12: [14, 28]
+          zold:
+            dates:
+              2: [5]
+              3: [5]
+              4: [2, 30]
+              5: [28]
+              6: [25]
+              7: [23]
+              8: [20]
+              9: [17]
+              10: [15]
+              11: [12]
+              12: [10]
+          fenyo:
+            dates:
+              1: [8, 22]

@@ -10,8 +10,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.14"
       - run: pip install -r requirements-test.txt
@@ -19,10 +19,11 @@ jobs:
       - run: pip install "$(grep '^habluetooth==' "$(python -c 'import homeassistant as h; print(h.__path__[0])')/package_constraints.txt")"
       - run: ruff check . && ruff format --check .
       - run: pytest
+      - run: python tools/calendars/convert.py check
   hassfest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: home-assistant/actions/hassfest@master
   hacs:
     runs-on: ubuntu-latest

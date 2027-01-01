@@ -1,0 +1,76 @@
+# Forrás: https://www.dtkh.hu/dl/city/2733/2322_Mak%C3%A1d_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Makád
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+zonings:
+  - name: Településrész
+    districts:
+      - name: Makád (kedd)
+        collections:
+          vegyes:
+            weekly: kedd
+          szelektiv:
+            dates:
+              1: [6, 20]
+              2: [3, 17]
+              3: [3, 17, 31]
+              4: [14, 28]
+              5: [12, 26]
+              6: [9, 23]
+              7: [7, 21]
+              8: [4, 18]
+              9: [1, 15, 29]
+              10: [13, 27]
+              11: [10, 24]
+              12: [8, 22]
+          zold:
+            dates:
+              2: [22]
+              3: [22]
+              4: [19]
+              5: [17]
+              6: [14]
+              7: [12]
+              8: [9]
+              9: [6]
+              10: [4]
+              11: [1, 29]
+              12: [27]
+          fenyo:
+            dates:
+              1: [11, 25]
+      - name: Makád üdülő (hétfő)
+        collections:
+          vegyes:
+            weekly: hétfő
+          szelektiv:
+            dates:
+              1: [12, 26]
+              2: [9, 23]
+              3: [9, 23]
+              4: [6, 20]
+              5: [4, 18]
+              6: [1, 15, 29]
+              7: [13, 27]
+              8: [10, 24]
+              9: [7, 21]
+              10: [5, 19]
+              11: [2, 16, 30]
+              12: [14, 28]
+          zold:
+            dates:
+              2: [22]
+              3: [22]
+              4: [19]
+              5: [17]
+              6: [14]
+              7: [12]
+              8: [9]
+              9: [6]
+              10: [4]
+              11: [1, 29]
+              12: [27]
+          fenyo:
+            dates:
+              1: [11, 25]

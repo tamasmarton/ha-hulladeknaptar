@@ -1,0 +1,37 @@
+# Forrás: https://eth-erd.hu/soskut-2027/
+# A forrásban a napok csak színnel vannak jelölve; a színeket program olvasta ki.
+town: Sóskút
+year: 2027
+provider: ÉTH
+page: https://eth-erd.hu/hulladeknaptar/
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [6, 20]
+      2: [3, 17]
+      3: [3, 17, 31]
+      4: [14, 28]
+      5: [12, 26]
+      6: [9, 23]
+      7: [7, 21]
+      8: [4, 18]
+      9: [1, 15, 29]
+      10: [13, 27]
+      11: [10, 24]
+      12: [8, 22]
+  zold:
+    dates:
+      4: [17]
+      5: [15]
+      6: [19]
+      7: [17]
+      8: [21]
+      9: [18]
+      10: [16]
+      11: [20]
+  fenyo:
+    dates:
+      1: [16]
+      2: [20]

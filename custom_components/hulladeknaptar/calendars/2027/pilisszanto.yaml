@@ -1,0 +1,38 @@
+# Forrás: https://home.collectviridis.hu/storage/pdf/2027/2095_Pilisszanto_Hulladeknaptar2027.pdf
+# A januári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+# A táblázat már az áthelyezett napokat írja.
+town: Pilisszántó
+year: 2027
+provider: Collect Viridis
+page: https://collectviridis.hu
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [12]
+      2: [9]
+      3: [9]
+      4: [6]
+      5: [4]
+      6: [1]
+      7: [13]
+      8: [10]
+      9: [7]
+      10: [5]
+      11: [2]
+      12: [14]
+  zold:
+    dates:
+      3: [17]
+      4: [21]
+      5: [19]
+      6: [17]
+      7: [21]
+      8: [18]
+      9: [15]
+      10: [20]
+      11: [17]
+  fenyo:
+    dates:
+      1: [13, 27]

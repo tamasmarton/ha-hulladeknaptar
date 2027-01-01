@@ -17,12 +17,12 @@ def test_lookup():
     assert FILE.streets("Utcás")[:2] == ["Fő utca", "Tó utca"]
     assert FILE.districts("Utcás", "Tó utca") == ["Falu", "Társasházak"]
     assert FILE.days(Place("Utcás", "Fő utca"))["vegyes"] == [date(2027, 1, 4), date(2027, 1, 7)]
-    assert FILE.days(Place("Utcás", "Tó utca", "Falu")) == FILE.days(Place("Egyfalva"))
+    assert FILE.days(Place("Utcás", "Tó utca", ("Falu",))) == FILE.days(Place("Egyfalva"))
 
 
 @pytest.mark.parametrize(
     "place",
-    [Place("Nincs"), Place("Utcás"), Place("Utcás", "Nincs"), Place("Utcás", "Tó utca"), Place("Utcás", "Tó utca", "Más")],
+    [Place("Nincs"), Place("Utcás"), Place("Utcás", "Nincs"), Place("Utcás", "Tó utca"), Place("Utcás", "Tó utca", ("Más",))],
 )
 def test_not_found(place):
     with pytest.raises(PlaceNotFound):

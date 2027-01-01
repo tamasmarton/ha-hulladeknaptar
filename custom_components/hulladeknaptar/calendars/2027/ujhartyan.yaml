@@ -1,0 +1,36 @@
+# Forrás: https://www.dtkh.hu/dl/city/2528/2367_%C3%9Ajharty%C3%A1n_Hullad%C3%A9knapt%C3%A1r2027.pdf
+town: Újhartyán
+year: 2027
+provider: DTkH
+page: https://www.dtkh.hu/telepules
+collections:
+  vegyes:
+    weekly: kedd
+  szelektiv:
+    dates:
+      1: [27]
+      2: [24]
+      3: [24]
+      4: [21]
+      5: [19]
+      6: [16]
+      7: [14]
+      8: [11]
+      9: [8]
+      10: [6]
+      11: [3]
+      12: [1, 29]
+  zold:
+    dates:
+      3: [9]
+      4: [6]
+      5: [4]
+      6: [1, 29]
+      7: [27]
+      8: [24]
+      9: [21]
+      10: [19]
+      11: [16]
+  fenyo:
+    dates:
+      1: [5, 19]

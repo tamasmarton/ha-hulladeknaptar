@@ -1,0 +1,39 @@
+# Forrás: https://szelektivkft.hu/megtekintes/984
+# A januári és februári „zöldhulladék” nap a naptár szerint csak fenyőfa, ezért itt fenyo.
+town: Szentlőrinckáta
+year: 2027
+provider: Szelektív Nonprofit Kft.
+page: https://szelektivkft.hu/telepulesek
+collections:
+  vegyes:
+    weekly: hétfő
+  szelektiv:
+    dates:
+      1: [8, 22]
+      2: [5, 19]
+      3: [5, 19]
+      4: [2, 16, 30]
+      5: [14, 28]
+      6: [11, 25]
+      7: [9, 23]
+      8: [6, 20]
+      9: [3, 17]
+      10: [1, 15, 29]
+      11: [12, 26]
+      12: [10, 24]
+  zold:
+    dates:
+      3: [22]
+      4: [19]
+      5: [15]
+      6: [28]
+      7: [26]
+      8: [23]
+      9: [20]
+      10: [18]
+      11: [15]
+      12: [13]
+  fenyo:
+    dates:
+      1: [11]
+      2: [8]
